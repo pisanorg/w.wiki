@@ -1,21 +1,19 @@
 # Python
 
-Information from [https://forums.fast.ai/t/recommended-python-learning-resources/26888](https://forums.fast.ai/t/recommended-python-learning-resources/26888) and other places.
-
 ## Beginners to programming
-- Whirlwind Tour of Python 2.2k Nice only book that covers all the essential Python basics without overwhelming the Python novice
-- Learn Python the Hard Way 750: widely used book for learning Python as a first programming language
-Automate the boring stuff with Python by Al Sweigart 512: Contains a lot of scripts to make your boring task easier.
-- Python tutorials by Sentdex 433: This website contains everything related to python from beginner to advance level
-- Python OOP’s tutorial by Corey Schafer 613 : OOP concepts in python, which are extensively used in pytorch.
-- Real Python 197 - A curated list of (long) blog posts on various aspects of Python programming from language fundamentals to advanced concepts, with applications along the way.
-- Udemy complete python bootcamp: Go from zero to hero in Python 3 245: (paid usually available for around $19) video and notebook based course that starts from the basics of Python and builds a few small milestone projects along the way.
-Learn to Program with Python 292: (video course) Full multipart introduction to programming with python by Derek Banas (free).
-- Introducing Python 215 - Excellent book with lots of examples, also introducing the python ecosystem and useful packages.
-Solo Learn 163: This app is good for beginners and gives you the game like feeling.
-Code academy 166: Good for beginners as it contains exercise also which will help you to learn quickly
-- Python - The No Theory Guide 400: Collection of Jupyter Notebooks that help you learn Python with hands-on Programming.
-- Introduction to Computer Science and Programming Using Python 726: This is a really good course, and recommended by a good number of folks from the Reddit Python community
+- [Whirlwind Tour of Python](https://github.com/jakevdp/WhirlwindTourOfPython) Nice only book that covers all the essential Python basics without overwhelming the Python novice
+- [Learn Python the Hard Way](https://learnpythonthehardway.org/): widely used book for learning Python as a first programming language
+- [Automate the boring stuff with Python](https://automatetheboringstuff.com/) by Al Sweigart: Contains a lot of scripts to make your boring task easier.
+- [Python tutorials](https://pythonprogramming.net/introduction-to-python-programming/) by Sentdex: This website contains everything related to python from beginner to advance level
+- [Python OOP’s tutorial by Corey Schafer](https://www.youtube.com/playlist?list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc) : OOP concepts in python, which are extensively used in pytorch.
+- [Real Python](https://realpython.com/) - A curated list of (long) blog posts on various aspects of Python programming from language fundamentals to advanced concepts, with applications along the way.
+- [Udemy complete python bootcamp](https://www.udemy.com/complete-python-bootcamp/): Go from zero to hero in Python 3 245: (paid usually available for around $19) video and notebook based course that starts from the basics of Python and builds a few small milestone projects along the way.
+- [Learn to Program with Python](https://youtu.be/nwjAHQERL08?list=PLGLfVvz_LVvTn3cK5e6LjhgGiSeVlIRwt): (video course) Full multipart introduction to programming with python by Derek Banas (free).
+- [Introducing Python](http://shop.oreilly.com/product/0636920028659.do) - Excellent book with lots of examples, also introducing the python ecosystem and useful packages.
+- [Solo Learn](https://www.sololearn.com/): This app is good for beginners and gives you the game like feeling.
+- [Code academy](https://www.codecademy.com/learn/learn-python): Good for beginners as it contains exercise also which will help you to learn quickly
+- [Python - The No Theory Guide](https://github.com/iArunava/Python-TheNoTheoryGuide): Collection of Jupyter Notebooks that help you learn Python with hands-on Programming.
+- [Introduction to Computer Science and Programming Using Python](https://www.edx.org/course/introduction-to-computer-science-and-programming-using-python): This is a really good course, and recommended by a good number of folks from the Reddit Python community
 
 ## Intermediate programmers
 - The Hitchhiker’s Guide to Python 521: a book on Python from Kenneth Reitz, the author of requests library. A comprehensive introduction into Python’s eco-system and best practices.
@@ -49,3 +47,5 @@ If you want to keep updated with the python articles, videos and more then subsc
 https://www.pythonweekly.com/ 89
 https://importpython.com/newsletter/ 43
 https://pycoders.com/ 67
+
+Reference: Many links and descriptions from [https://forums.fast.ai/t/recommended-python-learning-resources/26888](https://forums.fast.ai/t/recommended-python-learning-resources/26888) and other places.
