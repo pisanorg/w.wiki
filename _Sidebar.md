@@ -1,1 +1,0 @@
-[Yusuf Pisan](https://pisanorg.github.io/yusuf/)
