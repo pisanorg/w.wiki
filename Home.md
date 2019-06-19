@@ -5,5 +5,4 @@ Added stuff
 ## Languages 
 - [C++](./C++)
 - [Python](./Python)
-
-Lisp
+- Lisp
