@@ -1,5 +1,5 @@
 Welcome to the wiki wiki!
 
-[Python](/Python)
+[Python](./Python)
 C++
 Lisp
