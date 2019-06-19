@@ -4,15 +4,6 @@
 - [Python](./Python)
 - Lisp
 
-## Courses
-Resources specific to different courses.
-
-- [CSS 132/132 Computer Programming for Engineers I & II](./css132)
-- [CSS 342 Data Structures, Algorithms, and Discrete Mathematics I & II](./css342)
-- [CSS 382 Introduction to Artificial Intelligence](./css382)
-- [CSS 385 Introduction to Game Development](./css385)
-- [CSS 430 Operating Systems](./css430)
-
 ## Tools
 
 ### IDEs
@@ -37,3 +28,11 @@ Resources specific to different courses.
 ### UWB Local Resources
 - [CSS Linux Lab](./csslab) - connecting to UWB linux lab and unix help
 
+## Courses
+Resources specific to different courses.
+
+- [CSS 132/132 Computer Programming for Engineers I & II](./css132)
+- [CSS 342 Data Structures, Algorithms, and Discrete Mathematics I & II](./css342)
+- [CSS 382 Introduction to Artificial Intelligence](./css382)
+- [CSS 385 Introduction to Game Development](./css385)
+- [CSS 430 Operating Systems](./css430)
