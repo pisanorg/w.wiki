@@ -12,6 +12,8 @@
 - [Code::Blocks](http://www.codeblocks.org/)  - a free basic IDE for C++
 - [Eclipse](https://www.eclipse.org/downloads/) - multi-language IDE, [C/C++](https://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.cdt.doc.user%2Freference%2Fcdt_u_prop_build_settings_tool.htm) starters guide, and [tutorials](https://www.tutorialspoint.com/eclipse/)
 - [Visual Studio](/https://visualstudio.microsoft.com/)
+- [Emacs](./emacs) - everything and the kitchen sink
+- [Vim](https://www.vim.org/) - highly configurable text editor, but not for me
 
 ### Code Analysis
 - [clang-tidy](/clangtidy) - diagnosing and fixing typical programming errors
@@ -31,8 +33,9 @@
 ## Courses
 Resources specific to different courses.
 
-- [CSS 132/132 Computer Programming for Engineers I & II](./css132)
-- [CSS 342 Data Structures, Algorithms, and Discrete Mathematics I & II](./css342)
+- [Discord](https://discord.gg/5mEm92e) - discussion areas for all my courses
+- [CSS 132/133 Computer Programming for Engineers I & II](./css132)
+- [CSS 342/343 Data Structures, Algorithms, and Discrete Mathematics I & II](./css342)
 - [CSS 382 Introduction to Artificial Intelligence](./css382)
 - [CSS 385 Introduction to Game Development](./css385)
 - [CSS 430 Operating Systems](./css430)
