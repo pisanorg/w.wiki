@@ -1,1 +1,1 @@
-(Wiki Home](https://github.com/pisanorg/w/wiki)
+[Wiki Home](https://github.com/pisanorg/w/wiki)
