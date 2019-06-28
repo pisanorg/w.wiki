@@ -7,12 +7,15 @@ Provides a cloud based environment for programming. Make sure you save your work
 
 ### Getting Started
 
+The setup will take anywhere from 30 minutes to 3 hours depending on how fast emails are verified and accounts are approved, but once everything is in place you will be able to work from anywhere with all your documents stored in the cloud.
+
 1. [Instructor Only] [Setup Classroom](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-classroom.html)
 2. As a student, you should get an email inviting you to join an "AWS Educate Classroom"
 3. [Enter Classroom](https://www.awseducate.com/student/s/classrooms) via All Services > Cloud9
 (additional instructions as [setup-classroom](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-classroom.html#setup-classroom-sign-in-classroom-student-first) ) and follow the instructions to create your first environment.
    - If it is your first time logging into AWS, you will go through "Tell us about yourself", Agree to Terms, 
 Respond to an email to verify your email address, Respond to a second email to set your password, and then login via [https://www.awseducate.com/signin/SiteLogin](https://www.awseducate.com/signin/SiteLogin) to Create AWS Student Account, and then Agree to Vocareum Terms and Conditions which will finally lead you you [AWS Console](https://console.aws.amazon.com/console/home?region=us-east-1#) where you can choose All Services > Cloud9
+    - AWS account verification can take up to 2 hours
 4. Create Environment, call it something like `firstenv`
 4. Choose "Ubuntu Server" rather than "Amazon Linux" to make installing programs easier
 4. Create your first program: File > New From Template > C++ File
