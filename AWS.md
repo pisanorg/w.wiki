@@ -155,9 +155,25 @@ We would like to add some additional tools we can use
 Shell scripts are programs that work as if we had typed the commands on the command line.
 
 Create a new file `simplecompile.sh` using [this template](simplecompile.sh).
-You can use `./simplecompile.sh` to compile your program and run checks using clang-tidy and valgrind.
-
+You can use `./simplecompile.sh` to compile your program and run checks using clang-tidy and valgrind. 
 Modify `simplecompile.sh` as needed. 
+
+Create a new file `.clang-tidy` using [this template](clang-tidy-template).
+This file controls the checks that `clang-tidy` will perform,
+so all options do not have to be entered on the command line.
+
+If you want `clang-tidy` to check everything, you'd use
+```
+$ clang-tidy -checks="*" *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+```
+to only check for readability issues, you'd use
+```
+$ clang-tidy -checks="readability-*" *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+```
+with .clang-tidy in place, you can simply use
+```
+$ clang-tidy *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+```
 
 ### Using Travis CI
 
