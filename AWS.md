@@ -164,15 +164,15 @@ so all options do not have to be entered on the command line.
 
 If you want `clang-tidy` to check everything, you'd use
 ```
-$ clang-tidy -checks="*" *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+$ clang-tidy -checks="*" *.cpp -- -std=c++14 -Wall -Wextra -Wno-sign-compare
 ```
 to only check for readability issues, you'd use
 ```
-$ clang-tidy -checks="readability-*" *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+$ clang-tidy -checks="readability-*" *.cpp -- -std=c++14 -Wall -Wextra -Wno-sign-compare
 ```
 with .clang-tidy in place, you can simply use
 ```
-$ clang-tidy *.cpp -- -std=c++11 -Wall -Wextra -Wno-sign-compare
+$ clang-tidy *.cpp -- -std=c++14 -Wall -Wextra -Wno-sign-compare
 ```
 
 ### Using Travis CI
