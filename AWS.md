@@ -147,48 +147,16 @@ but a better way is to save it on GitHub
 ### Setting up Toolchain
 We would like to add some additional tools we can use
 
-- CMake for building and testing: `sudo snap install cmake --classic`
-- cppcheck for checking google-style compliance: `sudo snap install cppcheck`
-- cpplint for static code analysis: `pip install cpplint`
 - valgrind for memory leaks: `sudo snap install valgrind --classic`
-- Update the list of packages: `sudo apt update`
-- Clang for compiling and analyzing programs: `sudo apt install clang`
-- Clang tools: `sudo apt install clang-tools`
 - Clang tidy: `sudo apt install clang-tidy`
     
-### Setting up CMake
-CMake is used for compiling large projects. It is also used by CLion. A simple CMakeLists.txt file follows
-```
-project(hello)
-
-set(CMAKE_CXX_STANDARD 11)
-
-# Needed so clang-tidy knows how we compiled this project
-# Generates the compile_commands.json file
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
-
-# have compiler give warnings, but not for signed/unsigned
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -Wall -Wextra -Wno-sign-compare")
-
-add_executable(hello hello.cpp)
-
-# First time compiling program, use:
-# $ cmake CMakeLists.txt ; make clean; make
-# If you changed .cpp files but not CmakeLists.txt, to recompile use:
-# $ make
-```
-
-If you add files to the project, you will need to run `cmake CMakeLists.txt` again. If you have just modified
-files, you can use `make` to create a new executable
-
 ### A Shell Script: simplecompile.sh
 Shell scripts are programs that work as if we had typed the commands on the command line.
 
-Create a new file `simplecompile.sh` using [this template](cpp/simplecompile.sh).
-You can use `./simplecompile.sh` to compile your program and run checks using cppcheck, cpplint, valgrind and clang-tidy.
+Create a new file `simplecompile.sh` using [this template](simplecompile.sh).
+You can use `./simplecompile.sh` to compile your program and run checks using clang-tidy and valgrind.
 
-Modify `simplecompile.sh` as needed. For example, your programs probably does not need copyright notice, so
-`-legal/copyright` flag is appropriate.
+Modify `simplecompile.sh` as needed. 
 
 ### Using Travis CI
 
@@ -213,12 +181,8 @@ dist: xenial
 
 before_install:
   - sudo apt-get install valgrind
-  - sudo apt-get install cppcheck
-  - sudo -H pip install cpplint
   - sudo apt install clang-tidy
   - uname -a
-  - cppcheck --version
-  - pip show cpplint
   - g++ --version
   - valgrind --version
 
