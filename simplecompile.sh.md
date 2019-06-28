@@ -1,3 +1,4 @@
+```sh
 #!/bin/bash
 
 # To more easily compile and run this program on CSS Linux Lab
@@ -33,3 +34,4 @@ echo "*** cleaning up"
 rm myprogram.exe
 
 date
+```
