@@ -9,7 +9,8 @@ Provides a cloud based environment for programming. Make sure you save your work
 
 1. [Instructor Only] [Setup Classroom](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-classroom.html)
 2. As a student, you should get an email inviting you to join an "AWS Educate Classroom"
-3. [Enter Classroom](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-classroom.html#setup-classroom-sign-in-classroom-student-first)
+3. [Enter Classroom](https://www.awseducate.com/student/s/classrooms) 
+(additional instructions as [setup-classroom](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-classroom.html#setup-classroom-sign-in-classroom-student-first) )
 and follow the instructions to create your first environment.
     - Choose "Ubuntu Server" rather than "Amazon Linux" to make installing programs easier
 4. Create your first program: File > New From Template > C++ File
