@@ -20,8 +20,9 @@ date
 echo "*** Compiling"
 g++ -std=c++14 -Wall -Wextra -Wno-sign-compare *.cpp -g -o myprogram.exe
 
+# clang-tidy relies on .clang-tidy file to be present
 echo "*** clang-tidy"
-clang-tidy -checks="*" *.cpp -- -std=c++14 -Wall -Wextra -Wno-sign-compare
+clang-tidy *.cpp -- -std=c++14 -Wall -Wextra -Wno-sign-compare
 
 echo "*** running"
 ./myprogram.exe
