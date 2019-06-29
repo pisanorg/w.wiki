@@ -27,10 +27,7 @@ A sample `CMakeLists.txt` file, as used used by CLion, with explanations of all 
 ```
 project(sample)
 
-set(CMAKE_CXX_STANDARD 11)
-
-# Use a modern c++, can also be enabled via "set(CMAKE_CXX_STANDARD 11)" in CMakeLists.\
-txt file
+# Use a modern c++ version
 # -std=c++11 OR -std=c++14 OR -std=c++17 OR -std=c++20
 
 # Produce debugging information
