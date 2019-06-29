@@ -1,6 +1,6 @@
 
 ## Languages 
-- [C++](./C++)
+- [C++](./C)
 - [Python](./Python)
 - Lisp
 
