@@ -17,7 +17,7 @@ In C++, use a range based for loop with auto reference when iterating through th
     cout << item << endl;
 ```
 
-We also want to print arrays, or rather vectors in C++, but there is no default format specified, so for convenience, let's always print vectors in square brackets, separated by commas.
+We also want to print arrays, or rather vectors in C++, but there is no default format specified, so for convenience, let's always print vectors in square brackets, separated by commas making sure we do not have any extra commas.
 
 ```C++
 template<class T>
