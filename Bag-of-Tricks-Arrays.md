@@ -142,10 +142,10 @@ Attempt 3: Create a set (or an unordered_set) and check the set as you go throug
 
 Unclassified:
 
-https://leetcode.com/problems/pascals-triangle/
-https://leetcode.com/problems/pascals-triangle-ii/
-https://leetcode.com/problems/majority-element/
-https://leetcode.com/problems/rotate-array/
+- https://leetcode.com/problems/pascals-triangle/
+- https://leetcode.com/problems/pascals-triangle-ii/
+- https://leetcode.com/problems/majority-element/
+- https://leetcode.com/problems/rotate-array/
 
 
 
