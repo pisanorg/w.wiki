@@ -3,7 +3,7 @@
 
 Arrays or `vector` in C++ is the most commonly used data structure. It is fast. We can access an element by its index at `O(1)` time. We can go through all the elements in `O(n)` time. It it is sorted, we can use binary search and find an item in `O(n logn)` time. Arrays are as compact as they can be. There is no overhead.
 
-In C++, use a range based for loop with auto reference when iterating through the array when possible.
+In C++, use a range based for loop with auto reference when iterating through the array when possible. You can use const auto for safety (but not for efficiency). Reference, `&`, is especially important when iterating through strings and other larger data structures.
 
 ```C++
   vector<int> nums{1, 3, 5};
