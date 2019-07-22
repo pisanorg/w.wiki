@@ -5,6 +5,7 @@
 - Lisp
 
 [Bag of Tricks](./bag-of-tricks) - not language dependent, but with C++ bias.
+[arrays](./bag-of-tricks/arrays) - not language dependent, but with C++ bias.
 
 ## Tools
 
