@@ -35,6 +35,23 @@ ostream &operator<<(ostream &os, const vector<T> &v) {
 
 Now we can write `cout << v << endl;` for any vector.
 
+The size of a vector in C++ is `size_t` (often `unsigned long long`) and *not* `int`. This can get us into trouble at times. Examine the two loops below, both of them check a sorted array to see if a number is the same as the number after (or before) it.
+
+```C++
+  for (int i = 0; i < ns.size() - 1; ++i) {
+      if (ns[i] == ns[i + 1])
+        cout << "Duplicate: " << ns[i] << endl;
+  }
+  for (int i = 1; i < ns.size(); ++i) {
+    if (ns[i] == ns[i - 1])
+      cout << "Duplicate: " << ns[i] << endl;
+  }
+```
+
+Unfortunately, the first loop will give error when the vector `ns` is empty. Subtracting 1 from an `size_t` which is internally `unsigned long long` will give you 18446744073709551615 (that is `ULLONG_MAX` or  `2^64 - 1` on my machine). 
+
+Advice: When comparing adjacent elements, start from index-1 rather than index 0 and compare with previous element.
+
 ### Trade space for time
 
 Inspirations:
