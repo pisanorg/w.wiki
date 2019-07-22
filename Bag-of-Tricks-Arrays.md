@@ -5,7 +5,7 @@ Arrays or `vector` in C++ is the most commonly used data structure. It is fast. 
 
 In C++, use a range based for loop with auto reference when iterating through the array when possible.
 
-```
+```C++
   vector<int> nums{1, 3, 5};
   for (auto &item: nums)
     cout << item << endl;
