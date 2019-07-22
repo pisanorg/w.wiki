@@ -17,6 +17,24 @@ In C++, use a range based for loop with auto reference when iterating through th
     cout << item << endl;
 ```
 
+We also want to print arrays, or rather vectors in C++, but there is no default format specified, so for convenience, let's always print vectors in square brackets, separated by commas.
+
+```C++
+template<class T>
+ostream &operator<<(ostream &os, const vector<T> &v) {
+  if (v.empty())
+    return os << "[]";
+  auto it = v.cbegin();
+  os << "[" << *it++;
+  while (it != v.cend())
+    os << "," << *it++;
+  os << "]";
+  return os;
+}
+```
+
+Now we can write `cout << v << endl;` for any vector.
+
 ### Trade space for time
 
 Inspirations:
