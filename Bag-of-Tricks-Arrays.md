@@ -3,11 +3,24 @@
 
 Arrays or `vector` in C++ is the most commonly used data structure. It is fast. We can access an element by its index at `O(1)` time. We can go through all the elements in `O(n)` time. It it is sorted, we can use binary search and find an item in `O(n logn)` time. Arrays are as compact as they can be. There is no overhead.
 
+In C++, use a range based for loop with auto reference when iterating through the array when possible.
+
+```
+  vector<int> nums{1, 3, 5};
+  for (auto &item: nums)
+    cout << item << endl;
+  vector<string> strs{"yes", "maybe", "no"};
+  for (auto &item: strs)
+    cout << item << endl;
+  string str = "hello world";
+  for (auto &item: str)
+    cout << item << endl;
+```
+
 ### Trade space for time
 
 Inspirations:
 [1](https://leetcode.com/problems/two-sum/)
-
 
 Problem: Given an array of integers, find two numbers that add up to a given target value.
 
@@ -33,12 +46,13 @@ Solution: Set `unique_location` to 1. Loop with `i` going from 1 to n. If the va
 
 Problem: Given an array nums and a value val, remove all instances of that value in-place and return the new length.
 
-Solution: Need to move the unwanted value to the end of the array. Have `tail` point to the last element. Decrement the tail until we get to a value that does not need to be removed. Loop from start to tail. If the value at start need to be removed, swap the values at start and tail and decrease tail. 
+Solution: Need to move the unwanted value to the end of the array. Have `tail` point to the last element. Decrement the tail until we get to a value that does not need to be removed. Loop from start to tail. If the value at start need to be removed, swap the values at start and tail and decrease tail.  
 
 ### Binary Search is fast
 
 Inspirations:
 [35](https://leetcode.com/problems/search-insert-position/submissions/)
+[167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
 Binary search is much much faster than linear search. `O(log n)` versus `O(n)`. To find an item in a list with 1,048,576 (or 2^ 20) items linear search will on average make over 500,000 comparisons versus a maximum of 20 by binary search.
 
@@ -46,14 +60,18 @@ Problem: Given a sorted array, return the index of the target or the index where
 
 Solution: `lo = 0` and `hi = last index`. Check if target is less than the value at `lo` or larger than value at `hi`. If not, start binary search and repeat as long as `lo < hi`. `mid = lo + (hi - lo) / 2;` Either target is at `mid` or target is in lo-mid or target is in mid-hi ranges. For cases when target is not in the array, check when `hi - lo == 1` and target is greater than value at `lo` and less than value at `hi`, and in those cases return `lo + 1`.
 
+Problem: Given a sorted array of integers, find two numbers that add up to a given target value.
+
+Solution: For each item in the array, perform binary search on the remainder of the array for a value that will get it to the target. Space `O(1)`, Time `O(n log n)` since there are n items in array and doing binary search for each. 
 
 ### Maximum SubArray
 
 Inspirations:
 [53](https://leetcode.com/problems/maximum-subarray/),
 [GfG](https://www.geeksforgeeks.org/maximum-subarray-sum-using-divide-and-conquer-algorithm/),
-[Kadene's Algorithm](https://en.wikipedia.org/wiki/Maximum_subarray_problem)
-[121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+[Kadene's Algorithm](https://en.wikipedia.org/wiki/Maximum_subarray_problem),
+[121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/),
+[122](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
 
 Problem: Given an array, with positive and negative values, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.
 
@@ -65,6 +83,9 @@ Problem: Given an array where each element is the current price of a stock on th
 
 Solution: Keep track of lowest, highest and bestProfitSoFar. All of them are equal to the first element of the array initially. Loop with `i` from 1 to n. If the price at `i` is better than the highest, update highest and bestProfitSoFar. If price at `i` is less than the lowest, set both lowest and highest to the new value. Space `O(1)`, Time `O(n)`.
 
+Problem: Given an array where each element is the current price of a stock on that day, calculate maximum profit if only allowed to buy and sell as many times as you like.
+
+Solution: Every time price goes up, increase max profit. Loop with `i` from 1 to n. If the price at `i` is better than the previous price, increase max profit by price difference. If the price at `i` is less, don't do anything. This automaticaly takes care of increasing prices by updating max profit incrementally. Example: for [1, 7, 10, 15], increase profit by 6, 3, and then 5. Space `O(1)`, Time `O(n)`.
 
 ### Arrays for large numbers
 
@@ -87,11 +108,27 @@ Since both arrays are sorted, we can do this in `O(n+m)` time and space. We need
 - One of the arrays can be empty
 - While looping one of the arrays will finish first, so after the loop add any remaining elements. We can try to add all remaining elements from arr1 and arr2. One of them will be empty, so will only execute one loop.
 
+### Duplicates
+
+Inspirations:
+[217](https://leetcode.com/problems/contains-duplicate/)
+
+Problem: Given an array, return true if the array has a duplicate elements.
+
+Attempt 1: For each element, check if it appears in the rest of the array. Time `O(n^2)`. Expensive.
+
+Attempt 2: Sort the array and check if any element is the same as previous. Time `O(n log n)`. Better
+
+Attempt 3: Create a set (or an unordered_set) and check the set as you go through the array. Time `O(n)` assuming checking item in the set is `O(1)`
+
 
 Unclassified:
 
 https://leetcode.com/problems/pascals-triangle/
 https://leetcode.com/problems/pascals-triangle-ii/
+https://leetcode.com/problems/majority-element/
+https://leetcode.com/problems/rotate-array/
+
 
 
 
