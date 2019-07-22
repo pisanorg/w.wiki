@@ -4,6 +4,8 @@
 - [Python](./Python)
 - Lisp
 
+[Bag of Tricks](./bag-of-tricks) - not language dependent, but with C++ bias.
+
 ## Tools
 
 ### IDEs
