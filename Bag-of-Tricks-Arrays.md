@@ -53,9 +53,47 @@ Inspirations:
 [53](https://leetcode.com/problems/maximum-subarray/),
 [GfG](https://www.geeksforgeeks.org/maximum-subarray-sum-using-divide-and-conquer-algorithm/),
 [Kadene's Algorithm](https://en.wikipedia.org/wiki/Maximum_subarray_problem)
+[121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 
 Problem: Given an array, with positive and negative values, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.
 
 Attempt 1: Set max to be the first element, set curr to be the first element. Loop though the array with `i` from 1 to n. Add the value at `i` to `curr`. If `curr` is now less than value at `i`, set `curr` to value at `i`. Each iteration of the loop, update max based on curr as necessary. `O(1)` space, `O(n)` time.
 
 Attempt 2: Divide-and-conquer approach. Recursively call sumHelper with start and end indexes for the array. SumHelper returns larger of left-side of array, right-side of array or the full array. left-side and right-side of the array are calculated recursively. SumHelper has to return 2 indices and a sum for comparison. Time complexity is `T(n) = 2T(n/2) + Θ(n)` which gives `O(n log n)`
+
+Problem: Given an array where each element is the current price of a stock on that day, calculate maximum profit if only allowed to buy and sell once.
+
+Solution: Keep track of lowest, highest and bestProfitSoFar. All of them are equal to the first element of the array initially. Loop with `i` from 1 to n. If the price at `i` is better than the highest, update highest and bestProfitSoFar. If price at `i` is less than the lowest, set both lowest and highest to the new value. Space `O(1)`, Time `O(n)`.
+
+
+### Arrays for large numbers
+
+Inspirations:
+[66](https://leetcode.com/problems/plus-one/)
+
+Arrays can be used to represent numbers with arbitrary number digits, so `[1,2,3]` would be 123. We can then do any number of mathematical operations on these numbers.
+
+Problem: Given a number as an array of digits, add 1.
+
+Solution: Loop with `i` from n to 0 increasing the value at `i` by 1. If the digit value is less than 10, then we are done and can return from function. Otherwise, set digit to 0 and continue the loop. If the loop finishes, it means that we still have a carry to take care of, insert 1 to the beginning of array. Space is `O(1)`, Time is `O(n)`.
+
+### Merge sorted arrays
+
+Inspirations:
+[88](https://leetcode.com/problems/merge-sorted-array/)
+
+Since both arrays are sorted, we can do this in `O(n+m)` time and space. We need to keep track of where we are on both arrays as we consume and add them to the newly created array. Some important checks
+- We know the size of final array, so we can set the size at the beginning rather than increasing the size each time a new element is added (assuming duplicate numbers allowed in the array)
+- One of the arrays can be empty
+- While looping one of the arrays will finish first, so after the loop add any remaining elements. We can try to add all remaining elements from arr1 and arr2. One of them will be empty, so will only execute one loop.
+
+
+Unclassified:
+
+https://leetcode.com/problems/pascals-triangle/
+https://leetcode.com/problems/pascals-triangle-ii/
+
+
+
+
+ 
