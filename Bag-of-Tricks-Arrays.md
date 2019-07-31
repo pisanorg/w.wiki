@@ -58,6 +58,8 @@ Order of conditions is important. The below loop is attempting to find the next 
 while (isVowel(str[i]) && str[i] < str.size()) ++i;
 ```
 
+If we know how large the array/vector will be, use `resize` to set the initial size of the vector. This avoid unnecessary resizing and allows us to access any index in the vector rather than always adding new values to the end.
+
 ### Trade space for time
 
 Inspirations:
