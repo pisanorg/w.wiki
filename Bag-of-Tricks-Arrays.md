@@ -105,6 +105,10 @@ Problem: Given a sorted array of integers, find two numbers that add up to a giv
 
 Solution: For each item in the array, perform binary search on the remainder of the array for a value that will get it to the target. Space `O(1)`, Time `O(n log n)` since there are n items in array and doing binary search for each. 
 
+Problem: Given an array, find the number of unique pairs `(i,j)` that have a difference of `k`.
+
+Solution: Sort the array, and then go through the array looking for the `i`s complement `j` that will add up to `k`. Use binary search in the remainder of the array as you traverse the array. Array might have duplicates, so use a `set` to skip numbers that have already been looked at.
+
 ### Maximum SubArray
 
 Inspirations:
