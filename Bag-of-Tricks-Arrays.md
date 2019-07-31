@@ -50,7 +50,13 @@ The size of a vector in C++ is `size_t` (often `unsigned long long`) and *not* `
 
 Unfortunately, the first loop will give error when the vector `ns` is empty. Subtracting 1 from an `size_t` which is internally `unsigned long long` will give you 18446744073709551615 (that is `ULLONG_MAX` or  `2^64 - 1` on my machine). 
 
-Advice: When comparing adjacent elements, start from index-1 rather than index 0 and compare with previous element.
+**Advice**: When comparing adjacent elements, start from index-1 rather than index 0 and compare with previous element.
+
+Order of conditions is important. The below loop is attempting to find the next consonant character in a string, BUT checking that `i` is less than size *after* accessing the index at `i` means that we are accessing beyond the string boundaries with unexpected results.
+
+```C++
+while (isVowel(str[i]) && str[i] < str.size()) ++i;
+```
 
 ### Trade space for time
 
