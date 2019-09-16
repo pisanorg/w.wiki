@@ -21,11 +21,12 @@ Some of these warnings are due to style or even possibly false positives, so you
 3. Since you do not want to type this long command line every time, you can either
 
 - Put this in your `.clang-tidy` file <br>
-`Checks:          '*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements'
-
+```
+Checks:          '*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements'
 HeaderFilterRegex: '.*' 
-`
+```
 
 - Or integrate it into your compilation script, such as [simple-compile.sh](simple-compile)
 
-4. `clang-tidy` can also **fix** your code if you include the `-fix` in the command line. You should make a copy before you let `clang-tidy` modify your files.
+4. `clang-tidy` can also **fix** your code if you include the `-fix` in the command line. You should make a copy before you let `clang-tidy` modify your files. See (this page)[https://sarcasm.github.io/notes/dev/clang-tidy.html] for extra configuration details.
+
