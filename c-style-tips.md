@@ -21,4 +21,10 @@ Some of these warnings are due to style or even possibly false positives, so you
 - [google-build-using-namespace](https://clang.llvm.org/extra/clang-tidy/checks/google-build-using-namespace.html) - for simplicity allow `using namespace std;` 
 - [google-readability-braces-around-statements](https://clang.llvm.org/extra/clang-tidy/checks/readability-braces-around-statements.html) and readability-braces-around-statements - allow compact code without `{`
 
-3. Since you do not want to type this long command line every time, you should integrate it into your compilation script, sample script [simple-compile.sh](simple-compile)
+3. Since you do not want to type this long command line every time, you can either
+
+- Put this in your `.clang-tidy` file
+
+`Checks:          '*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements' `
+
+- Or integrate it into your compilation script, sample script [simple-compile.sh](simple-compile)
