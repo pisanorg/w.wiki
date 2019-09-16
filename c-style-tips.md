@@ -10,11 +10,11 @@ Reading through and remembering all of the [clang tidy checks](https://clang.llv
 
 2. Run clang-tidy with **all** the checks enabled using `-checks="*"`. This will produce lots of warnings
 
-`clang-tidy *.cpp -extra-arg=-std=c++14 -checks="*" --`
+`clang-tidy *.cpp -checks="*" -- -std=c++14`
 
 Some of these warnings are due to style or even possibly false positives, so you need to adjust clang-tidy settings to ignore some checks by listing them with a `-` before their names
 
-`clang-tidy *.cpp -extra-arg=-std=c++14 -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements" --`
+`clang-tidy *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements" -- -std=c++14`
 
 
 - [cppcoreguidelines-pro-bounds-array-to-pointer-decay](https://clang.llvm.org/extra/clang-tidy/checks/cppcoreguidelines-pro-bounds-array-to-pointer-decay.html) - do not give warnings on assert
