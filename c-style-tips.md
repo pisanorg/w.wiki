@@ -22,7 +22,8 @@ Some of these warnings are due to style or even possibly false positives, so you
 
 - Put this in your `.clang-tidy` file <br>
 `Checks:          '*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements'
-HeaderFilterRegex: '*' 
+
+HeaderFilterRegex: '.*' 
 `
 
 - Or integrate it into your compilation script, such as [simple-compile.sh](simple-compile)
