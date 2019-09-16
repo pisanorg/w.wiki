@@ -1,6 +1,8 @@
 # C++ Style tips
 
-(LLVM Coding Standards)[http://llvm.org/docs/CodingStandards.html] are a good starting point. (clang-tidy)[https://clang.llvm.org/extra/clang-tidy/] builds on that and includes additional checks, but reading through and remembering all of the [clang tidy checks](https://clang.llvm.org/extra/clang-tidy/checks/list.html) is impossible, so below is my shortcut.
+[LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html) are a good starting point. (clang-tidy)[https://clang.llvm.org/extra/clang-tidy/] builds on that and includes additional checks, but reading through and remembering all of the [clang tidy checks](https://clang.llvm.org/extra/clang-tidy/checks/list.html) is impossible, so below is my suggested shortcut.
+
+You should ideally get your own copy of these tools from [Clang web page](http://clang.llvm.org/), but you can also use it on CSS Linux Labs. If you are using AWS/Ubuntu, you can install them simply by using `sudo apt-get install clang-tidy`
 
 1. Check there are no warnings when you compile your program
 
