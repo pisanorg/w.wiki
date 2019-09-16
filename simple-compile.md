@@ -29,7 +29,7 @@ echo "*** cppcheck"
 cppcheck --enable=all --force --inconclusive --language=c++ --std=posix --suppress=missingIncludeSystem *.cpp *.h
 
 echo "*** clang-tidy"
-clang-tidy *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-llvm-header-guard" -- -std=c++14
+clang-tidy -header-filter=.* *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-llvm-header-guard" -- -std=c++14
 
 echo "*** running"
 ./myprogram.exe
