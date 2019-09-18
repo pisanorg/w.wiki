@@ -19,7 +19,7 @@ Some of these warnings are due to style or even possibly false positives, so you
 
 `clang-tidy -header-filter=.* *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements" -- -std=c++14`
 <br>
-- [-header-filter=.*] Include warnings from headers matching the given regular expression
+- [-header-filter=.*](*https://clang.llvm.org/extra/clang-tidy/) Include warnings from headers matching the given regular expression
 - [cppcoreguidelines-pro-bounds-array-to-pointer-decay](https://clang.llvm.org/extra/clang-tidy/checks/cppcoreguidelines-pro-bounds-array-to-pointer-decay.html) - do not give warnings on assert
 - [google-build-using-namespace](https://clang.llvm.org/extra/clang-tidy/checks/google-build-using-namespace.html) - for simplicity allow `using namespace std;` 
 - [google-readability-braces-around-statements](https://clang.llvm.org/extra/clang-tidy/checks/readability-braces-around-statements.html) and readability-braces-around-statements - allow compact code without `{`
