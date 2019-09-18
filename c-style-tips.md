@@ -1,12 +1,16 @@
 # C++ Style tips
 
-[LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html) are a good starting point. (clang-tidy)[https://clang.llvm.org/extra/clang-tidy/] builds on that and includes additional checks, but reading through and remembering all of the [clang tidy checks](https://clang.llvm.org/extra/clang-tidy/checks/list.html) is impossible, so below is my suggested shortcut.
+Stroustrup and Sutter put together [cpp core guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html) which has good examples, but is a bit long (~500 pages).
 
-You should ideally get your own copy of these tools from [Clang web page](http://clang.llvm.org/), but you can also use it on CSS Linux Labs. If you are using AWS/Ubuntu, you can install them simply by using `sudo apt-get install clang-tidy`
+[LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html) are another good source of style. But, we need something that can be configured and can check different syles. That is where [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) comes in. It incorporates all types of [checks](https://clang.llvm.org/extra/clang-tidy/checks/list.html) and can be fully customized.
+
+You should ideally get your own copy of clang-tidy from [Clang web page](http://clang.llvm.org/), but you can also use it on CSS Linux Labs. If you are using AWS/Ubuntu, you can install it by using `sudo apt-get install clang-tidy`
 
 1. Check there are no warnings when you compile your program
 
 `g++ -std=c++14 -Wall -Wextra *.cpp`
+
+If you do not know what the different flags are, visit [gcc options](https://gcc.gnu.org/onlinedocs/gcc/Option-Summary.html) or if you are using clang as your compiler, visit [clang options](https://clang.llvm.org/docs/ClangCommandLineReference.html)
 
 2. Run clang-tidy with **all** the checks enabled using `-checks="*"`. This will produce lots of warnings <br>
 `clang-tidy *.cpp -checks="*" -- -std=c++14`
