@@ -31,7 +31,7 @@
 - [AWS](./aws) - setting up your own virtual machine
 
 ### UWB Local Resources
-- [CSS Linux Lab](./csslab) - connecting to UWB linux lab and unix help
+- [CSS Linux Lab](css-linux-lab) - connecting to UWB linux lab and unix help
 
 ## Courses
 Resources specific to different courses.
