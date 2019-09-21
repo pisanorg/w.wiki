@@ -26,7 +26,7 @@ Code is read (and debugged) much more than it is written, so we need to establis
 
 ## Complexity - Big O notation
 - [Cracking the Coding Interview - VI Big O](files/McDowell_ch6_Big_O.pdf)
-- [Cracking the Coding Interview - XI Advanced Topics](filess/McDowell_ch11_Advanced%20Topics.pdf)
+- [Cracking the Coding Interview - XI Advanced Topics](files/McDowell_ch11_Advanced%20Topics.pdf)
 - [Topcode Big O Cartoons](https://www.topcoder.com/blog/learning-understanding-big-o-notation/)
 - [Traveling Salesman Problem](https://www.geeksforgeeks.org/travelling-salesman-problem-set-1/)
 
