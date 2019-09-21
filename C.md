@@ -21,6 +21,7 @@ Code is read (and debugged) much more than it is written, so we need to establis
 ## Content to organize
 
 - Compiling C++ programs. [What flags to use](cpp-compilation-flags)
+- [CSS Linux Lab](css-linux-lab)
 
 ## Links to organize
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
