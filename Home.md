@@ -32,6 +32,7 @@
 
 ### UWB Local Resources
 - [CSS Linux Lab](css-linux-lab) - connecting to UWB linux lab and unix help
+- [Creating a zip file](creating-a-zipfile) - to submit to Canvas
 
 ## Courses
 Resources specific to different courses.
