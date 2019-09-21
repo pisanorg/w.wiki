@@ -2,6 +2,8 @@
 
 Code is read (and debugged) much more than it is written, so we need to establish a common style. [My C++ style tips](c-style-tips).
 
+[cplusplus.com](http://www.cplusplus.com/reference/stl/) is a great reference with good examples.
+
 ## Books
 - [StackOverFlow: The Definitive C++ Book Guide and List](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
 - [Software Design Using C++: An online Book](https://cis.stvincent.edu/html/tutorials/swd/index.html)
@@ -21,6 +23,12 @@ Code is read (and debugged) much more than it is written, so we need to establis
 ## Content to organize
 
 - Compiling C++ programs. [What flags to use](cpp-compilation-flags)
+
+## Complexity - Big O notation
+- [Cracking the Coding Interview - VI Big O](xxx)
+- [Cracking the Coding Interview - XI Advanced Topics](xxx)
+- [Topcode Big O Cartoons](https://www.topcoder.com/blog/learning-understanding-big-o-notation/)
+- [Traveling Salesman Problem](https://www.geeksforgeeks.org/travelling-salesman-problem-set-1/)
 
 ## Links to organize
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
