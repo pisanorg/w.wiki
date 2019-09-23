@@ -13,7 +13,7 @@ ln -s "/usr/local/opt/llvm/bin/clang-format" "/usr/local/bin/clang-format"
 ln -s "/usr/local/opt/llvm/bin/clang-tidy" "/usr/local/bin/clang-tidy"
 ```
 - On AWS/Ubuntu, install it by using `sudo apt-get install clang-tidy`
-- On Windows, install it by using ???
+- On Windows, install it by using installer from [https://llvm.org/builds/](https://llvm.org/builds/)
 
 1. Check there are no warnings when you compile your program
 
