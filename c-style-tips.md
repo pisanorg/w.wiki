@@ -4,7 +4,7 @@ Stroustrup and Sutter put together [cpp core guidelines](http://isocpp.github.io
 
 [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html) are another good source of style. But, we need something that can be configured and can check different syles. That is where [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) comes in. It incorporates all types of [checks](https://clang.llvm.org/extra/clang-tidy/checks/list.html) and can be fully customized.
 
-You should ideally get your own copy of clang-tidy from [Clang web page](http://clang.llvm.org/), but you can also use it on CSS Linux Labs. 
+You should ideally get your own copy of clang-tidy, but you can also use it on CSS Linux Labs. 
 
 - On MacOs, install it by using
 ```
@@ -13,7 +13,7 @@ ln -s "/usr/local/opt/llvm/bin/clang-format" "/usr/local/bin/clang-format"
 ln -s "/usr/local/opt/llvm/bin/clang-tidy" "/usr/local/bin/clang-tidy"
 ```
 - On AWS/Ubuntu, install it by using `sudo apt-get install clang-tidy`
-- On Windows, install it by using installer from [https://llvm.org/builds/](https://llvm.org/builds/)
+- On Windows, install it by using installer from [follow the instructions in comments](https://intellij-support.jetbrains.com/hc/en-us/community/posts/206606735/comments/115000631284)
 
 1. Check there are no warnings when you compile your program
 
