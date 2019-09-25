@@ -17,6 +17,11 @@ Every operating system has their quirks. Below are some useful tips.
 ## Tools
 
 ### IDEs
+
+IDEs improve your programming. Learn your IDE's shortcuts, especially the one about reformatting code.
+
+[Some quirks and general tips about IDEs](./ide-tips)
+
 - [CLion](https://www.jetbrains.com/clion/) IDE for C++
 - [IntelliJ](https://www.jetbrains.com/idea/) IDE for Java
 - [Code::Blocks](http://www.codeblocks.org/)  - a free basic IDE for C++
