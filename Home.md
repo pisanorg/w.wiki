@@ -12,7 +12,7 @@ Every operating system has their quirks. Below are some useful tips.
 
 - [Windows](./windows)
 - [Mac]
-- [Ubuntu] 
+- [Unix](./unix) 
 
 ## Tools
 
