@@ -11,7 +11,7 @@
 
 ### IDEs
 - [CLion](https://www.jetbrains.com/clion/) IDE for C++
-- [IntelliJ)(https://www.jetbrains.com/idea/) IDE for Java
+- [IntelliJ](https://www.jetbrains.com/idea/) IDE for Java
 - [Code::Blocks](http://www.codeblocks.org/)  - a free basic IDE for C++
 - [Eclipse](https://www.eclipse.org/downloads/) - multi-language IDE, [C/C++](https://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.cdt.doc.user%2Freference%2Fcdt_u_prop_build_settings_tool.htm) starters guide, and [tutorials](https://www.tutorialspoint.com/eclipse/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
@@ -19,10 +19,10 @@
 - [Vim](https://www.vim.org/) - highly configurable text editor, but not for me
 
 ### Code Analysis
-- [clang-tidy](/clangtidy) - diagnosing and fixing typical programming errors
+- [clang-tidy] - diagnosing and fixing typical programming errors
 - [Clang Static Analyzer](https://clang-analyzer.llvm.org/)
-- [cpplint](./cpplint) - static code analysis
-- [cppcheck](./cppcheck) - check conformance to Google Style guide
+- [cpplint] - static code analysis
+- [cppcheck] - check conformance to Google Style guide
 - [valgrind](./valgrind) - checking for memory leaks
 
 ### Repositories & Environments
