@@ -3,9 +3,12 @@
 
 The CSS Linux labs are located at UW1-320. The official page for all CSS labs is at https://www.uwb.edu/css/facilities
 
+Connecting to the CSS Lab machines is similar to connecting to homer (one of the main UW machines). The instructions from [IT Connect are here](https://itconnect.uw.edu/wares/uware/putty-software/putty-for-homer-users/)
+
 To work on the Linux machines, you need to 1) Establish a secure connection, 2) Transfer your files, and 3) Compile your program.
 
 A video demonstrating how to connect is available for [Mac](https://youtu.be/GXepXdYn2Xg) and [Windows](https://youtu.be/MnVFQtyPs38)
+
 
 ### 1. Establish a secure connection
 
