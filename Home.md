@@ -39,7 +39,7 @@ Resources specific to different courses.
 
 - [Discord](https://discord.gg/5mEm92e) - discussion areas for all my courses
 - [CSS 132/133 Computer Programming for Engineers I & II](./css132)
-- [CSS 342/343 Data Structures, Algorithms, and Discrete Mathematics I & II](./css342)
+- [CSS 342/343 Data Structures, Algorithms, and Discrete Mathematics I & II]
 - [CSS 382 Introduction to Artificial Intelligence](./css382)
-- [CSS 385 Introduction to Game Development](./css385)
-- [CSS 430 Operating Systems](./css430)
+- [CSS 385 Introduction to Game Development]
+- [CSS 430 Operating Systems]
