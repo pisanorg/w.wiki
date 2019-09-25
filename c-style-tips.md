@@ -117,5 +117,5 @@ CheckOptions:
 
 ```
 
-4. `clang-tidy` can also **fix** your code if you include the `-fix` in the command line. You should make a copy before you let `clang-tidy` modify your files. See (this page)[https://sarcasm.github.io/notes/dev/clang-tidy.html] for extra configuration details.
+4. `clang-tidy` can also **fix** your code if you include the `-fix` in the command line. You should make a copy before you let `clang-tidy` modify your files. See [this page](https://sarcasm.github.io/notes/dev/clang-tidy.html) for extra configuration details.
 
