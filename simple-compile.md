@@ -1,5 +1,4 @@
 ```
-
 #!/bin/bash
 
 # To more easily compile and run this program on CSS Linux Lab
@@ -7,8 +6,7 @@
 
 # if you get the following error:
 # -bash: ./simplecompile.sh: /bin/bash^M: bad interpreter: No such file or directory
-# It means your file has Windows style line endings "\r\n" instead of Unix line endings "\n"
-# Fix it using dos2unix
+# run dos2unix to fix it
 # $ dos2unix simplecompile.sh
 
 # make this file executable
@@ -19,28 +17,23 @@
 
 date
 
-echo "*** Compiling"
-g++ -std=c++14 -Wall -Wextra -Wno-sign-compare *.cpp -g -o myprogram.exe
+echo "*** compiling with clang++ to create an executable called myprogram"
+clang++ --version
+clang++ -std=c++14 -Wall -Wextra -Wno-sign-compare *.cpp -g -o myprogram
 
-echo "*** cpplint"
-cpplint *.cpp *.h
+echo "*** running clang-tidy using options from .clang-tidy"
+clang-tidy --version
+clang-tidy *.cpp --
 
-echo "*** cppcheck"
-cppcheck --enable=all --force --inconclusive --language=c++ --std=posix --suppress=missingIncludeSystem *.cpp *.h
-
-echo "*** clang-tidy"
-clang-tidy -header-filter=.* *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-llvm-header-guard" -- -std=c++14
-
-echo "*** running"
-./myprogram.exe
+echo "*** running myprogram"
+./myprogram
 
 # valgrind will detect memory leaks
 # echo "*** running with valgrind"
 # valgrind ./myprogram.exe
 
-echo "*** cleaning up"
-rm myprogram.exe
+echo "*** cleaning up, deleting myprogram"
+rm myprogram
 
 date
-
 ```
