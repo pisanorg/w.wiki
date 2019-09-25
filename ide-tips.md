@@ -38,7 +38,7 @@ Header and Implementation file shall be in the same folder
 Header and Implementation file shall always be lowercase
 ```
 
-![code-blocks-screenshot.png](/files/code-blocks-screenshot.png)
+![code-blocks-screenshot.png](files/code-blocks-screenshot.png)
 ```
 File->New->Class dialogue
 ```
