@@ -1,4 +1,4 @@
-total 240
+total 272
 -rw-r--r--  1 pisan  NETID\Domain Users     21 Sep 16 10:56 AI-Advances-in-2019.md
 -rw-r--r--  1 pisan  NETID\Domain Users  10874 Sep 16 10:56 AWS.md
 -rw-r--r--  1 pisan  NETID\Domain Users  11335 Sep 16 10:56 Bag-of-Tricks-Arrays.md
@@ -6,11 +6,12 @@ total 240
 -rw-r--r--  1 pisan  NETID\Domain Users     71 Sep 16 10:56 C--.md
 -rw-r--r--  1 pisan  NETID\Domain Users   1966 Sep 25 11:38 C.md
 -rw-r--r--  1 pisan  NETID\Domain Users    390 Sep 16 10:56 GitHub.md
--rw-r--r--  1 pisan  NETID\Domain Users   2036 Sep 25 11:38 Home.md
+-rw-r--r--  1 pisan  NETID\Domain Users   2177 Sep 25 12:18 Home.md
 -rw-r--r--  1 pisan  NETID\Domain Users   6189 Sep 16 10:56 Python.md
--rw-r--r--  1 pisan  NETID\Domain Users    402 Sep 21 11:25 _Footer.md
+-rw-r--r--  1 pisan  NETID\Domain Users    481 Sep 25 12:18 _Footer.md
 -rw-r--r--  1 pisan  NETID\Domain Users     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--  1 pisan  NETID\Domain Users      0 Sep 25 11:49 all-files.txt
+-rw-r--r--  1 pisan  NETID\Domain Users      0 Sep 25 12:19 all-files.txt
+-rw-r--r--  1 pisan  NETID\Domain Users     73 Sep 25 12:19 all-files.txt,
 -rw-r--r--  1 pisan  NETID\Domain Users   4603 Sep 25 11:38 c-style-tips.md
 -rw-r--r--  1 pisan  NETID\Domain Users    496 Sep 16 10:56 clang-tidy-template.md
 -rw-r--r--  1 pisan  NETID\Domain Users   1720 Sep 16 10:56 cpp-compilation-flags.md
@@ -20,7 +21,9 @@ total 240
 drwxr-xr-x  7 pisan  NETID\Domain Users    238 Sep 25 11:44 files
 -rw-r--r--  1 pisan  NETID\Domain Users    967 Sep 25 11:38 simple-compile.md
 -rw-r--r--  1 pisan  NETID\Domain Users    912 Sep 16 10:56 simplecompile.sh.md
+-rw-r--r--  1 pisan  NETID\Domain Users   5112 Sep 25 12:18 unix.md
 -rw-r--r--  1 pisan  NETID\Domain Users   5487 Sep 21 11:25 valgrind.md
+-rw-r--r--  1 pisan  NETID\Domain Users    296 Sep 25 12:18 windows.md
 
 ./files:
 total 13488
