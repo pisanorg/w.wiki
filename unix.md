@@ -2,7 +2,7 @@
 
 There are many flavors of Unix, below are some useful terms and commands to get your started.
 
-**Basic Unix Commands**: [css-linux-lab](./css-linux-lab)
+If working in CSS Lab, see [css-linux-lab](./css-linux-lab) instructions as well.
 
 Additional Tutorials: 
 - [http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html](http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html),
@@ -47,7 +47,7 @@ When you login, the default shell program is run, most often `/bin/bash`. This p
 pisan@uw1-320-10:~$ 
 ```
 
-See [css-linux-lab](./css-linux-lab) for some basic commands
+See [css-linux-lab](./css-linux-lab) when working in CSS Linux lab.
 
 ```
 touch, ls, mkdir, cd, cd .., ls -al, pwd, 
