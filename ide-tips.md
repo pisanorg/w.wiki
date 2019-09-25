@@ -16,14 +16,16 @@ Modify CMakeLists.txt file to include the flags you want for compilation, for ex
 set (CMAKE_CXX_FLAGS "-g -std=c++14 -Wall -Wextra")
 To create unix makefiles that work in linux labs. You need to comment out the cmake version in CMakeLists.txt since cmake in CSS Labs is 3.5.1
 
+```
 # cmake_minimum_required(VERSION 3.9)
+```
 To generate a unix make file, use cmake -G "Unix Makefiles" and afterward you can use make. If you have already built the project, use make clean to clean up the files.
 
 To create .h and .cpp files that are lowercase, Settings > Code Style > C/C++ > New File Extensions > File Naming Convention
 
-Use set(CMAKE_VERBOSE_MAKEFILE ON) to see the exact compilation instructions
+Use `set(CMAKE_VERBOSE_MAKEFILE ON)` to see the exact compilation instructions
 
-Restricting line length to 80 char on Mac: CLion -> Preferences -> Editor -> Code Style -> Right margin (columns) to 80
+Restricting line length to 80 char on Mac: `CLion -> Preferences -> Editor -> Code Style -> Right margin (columns)` to 80
 
 ## Tips & Hints for Code::Blocks
 You can rename the default file main.cpp to ass1.cpp by right clicking on it and choosing first Close File and then Rename File
@@ -34,7 +36,10 @@ Code::Blocks as well as other IDEs can ceate a new class file with some default 
 ```
 Header and Implementation file shall be in the same folder
 Header and Implementation file shall always be lowercase
-File->New->Class dialogue
+```
+
+![code-blocks-screenshot.png](/files/code-blocks-screenshot.png)
+```
 File->New->Class dialogue
 ```
 Code::Blocks categorizes files by type on he left hand side. If you do not want this, unselect Project->Project Tree->Categorize by File Types to see all files as one list.
