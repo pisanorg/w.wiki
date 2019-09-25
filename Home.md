@@ -7,6 +7,13 @@
 [Bag of Tricks](./bag-of-tricks) - not language dependent, but with C++ bias.
 [arrays](./bag-of-tricks/arrays) - not language dependent, but with C++ bias.
 
+## Operating Systems
+Every operating system has their quirks. Below are some useful tips.
+
+- [Windows](./windows)
+- [Mac]
+- [Ubuntu] 
+
 ## Tools
 
 ### IDEs
