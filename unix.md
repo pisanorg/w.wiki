@@ -1,6 +1,6 @@
 # Unix
 
-There are many flavors of Unix, b
+There are many flavors of Unix, below are some useful terms and commands to get your started.
 
 **Basic Unix Commands**: [css-linux-lab](./css-linux-lab)
 
