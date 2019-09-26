@@ -26,12 +26,14 @@ If you do not know what the different flags are, visit [gcc options](https://gcc
 
 Some of these warnings are due to style or even possibly false positives, so you need to adjust clang-tidy settings to ignore some checks by listing them with a `-` before their names
 
-`clang-tidy -header-filter=.* *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements" -- -std=c++14`
+`clang-tidy -header-filter=.* *.cpp -checks="*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-google-global-names-in-headers,-llvm-header-guard" -- -std=c++14`
 <br>
 - [-header-filter=.*](*https://clang.llvm.org/extra/clang-tidy/) Include warnings from headers matching the given regular expression
 - [cppcoreguidelines-pro-bounds-array-to-pointer-decay](https://clang.llvm.org/extra/clang-tidy/checks/cppcoreguidelines-pro-bounds-array-to-pointer-decay.html) - do not give warnings on assert
 - [google-build-using-namespace](https://clang.llvm.org/extra/clang-tidy/checks/google-build-using-namespace.html) - for simplicity allow `using namespace std;` 
 - [google-readability-braces-around-statements](https://clang.llvm.org/extra/clang-tidy/checks/readability-braces-around-statements.html) and readability-braces-around-statements - allow compact code without `{`
+- [google-global-names-in-headers](https://clang.llvm.org/extra/clang-tidy/checks/google-global-names-in-headers.html) - for class code OK to have `using namespace std`
+- [llvm-header-guard](https://clang.llvm.org/extra/clang-tidy/checks/llvm-header-guard.html) - llvm wants a very long header guard specifying the full directory, not needed
 
 
 3. Since you do not want to type this long command line every time, you can either
@@ -46,7 +48,7 @@ Some of these warnings are due to style or even possibly false positives, so you
 #
 ---
 # See https://clang.llvm.org/extra/clang-tidy/#using-clang-tidy for all possible checks
-Checks: '*,-fuchsia-*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-readability-braces-around-statements'
+Checks: '*,-fuchsia-*,-cppcoreguidelines-pro-bounds-array-to-pointer-decay,-google-build-using-namespace,-google-readability-braces-around-statements,-readability-braces-around-statements,-readability-braces-around-statements,-google-global-names-in-headers,-llvm-header-guard'
 
 WarningsAsErrors:  '*'
 HeaderFilterRegex: '.*'
