@@ -24,13 +24,15 @@ Download and install Husky OnNet https://itconnect.uw.edu/connect/uw-networks/ab
 
 Install a program to transfer your files and make sure you can connect to `uw1-320-lab.uwb.edu`. FTP (file transfer protocol) is one of the oldest protocols for the internet for transferring files. SFTP is the secure FTP protocol. The recommended programs are:
 
-- For Windows, WinSCP https://winscp.net/eng/download.php
+- For Windows, MobaXterm allows shell access as well as an easy way to transfer files, download from https://mobaxterm.mobatek.net/
+- For Windows, to transfer files you can also use WinSCP https://winscp.net/eng/download.php
 - For Mac or Windows, FileZilla https://filezilla-project.org/
 
 ### 3. Compile your program
 
 Before you can compile your program on the linux machine, you need a terminal window.
 
+- For Windows, MobaXterm allows shell access as well as an easy way to transfer files, download from https://mobaxterm.mobatek.net/
 - For Windows, PuTTY https://itconnect.uw.edu/wares/uware/putty-software/
 - For Mac, Terminal (located in /Applications/Utilities) and use `ssh uwid@uw1-320-lab.uwb.edu`
 
@@ -43,7 +45,7 @@ Putting all your programs into the same folder will quickly get messy, so follow
 5. `mkdir css133` -- create a directory called css133
 6. `cd css133` -- change into directory css133
 7. `mkdir labs` -- make a directory called labs
-8. `pwd` -- check out out currect directory, should be /home/NETID/uwid/ucourses/css133/labs
+8. `pwd` -- check out out current directory, should be /home/NETID/uwid/ucourses/css133/labs
 9. `cd labs` -- change into directory called labs
 10. `mkdir lab1` -- make a directory, you have probably caught on to the pattern by now
 11. `cd lab1` -- yep, now we are in /home/NETID/uwid/ucourses/css133/labs/lab1
@@ -51,7 +53,13 @@ Putting all your programs into the same folder will quickly get messy, so follow
 Using your FTP program (WinSCP or FileZilla), transfer your program, let's call it `hello.cpp` to the lab1 directory you just created.
 
 Compile your program using
-`g++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello`
+```
+g++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
+```
+or
+```
+clang++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
+```
 
 Make sure that your program works as expected. Do not type the `>` sign. That is the shell prompt. Depending on your configuration you might see `$` instead.
 
