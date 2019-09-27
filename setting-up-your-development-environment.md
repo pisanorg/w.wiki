@@ -32,6 +32,8 @@ At this point you should be able to execute `clang++ --version` to confirm the c
 
 5. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
 
+6. If the above instructions have not worked for you can download a copy of my `C:\msys64` directory. It is large and no guarantee that tit will work on your machine (and you should not normally download executables from web pages), but it is provided as a last resort. [msys64-gcc-large-20190927.zip](https://drive.google.com/a/uw.edu/file/d/10Ng1rOBaaU9frz-UzZxJhlqr4JGkbtOu/view?usp=sharing)
+
 
 ## Mac
 Mac relies on Xcode for compilers or you can install g++ and gcc via brew
