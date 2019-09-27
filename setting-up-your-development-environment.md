@@ -1,5 +1,7 @@
 # Setting up your Development Environment
 
+**The below information is a bit dated (was written in 2018), but included here as it might still be useful for many people.**
+
 Setting up your development environment is not a quick task, but if done right it can save you hundreds of hours.
 
 My preferred development environment for C++ is CLion running on Mac. I have also included details of my Windows development environment since lots of people use Windows. Visual Studio, Eclipse and other IDEs have similar features to CLion, so modify the instructions as needed to get the same functionality.
