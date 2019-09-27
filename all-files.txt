@@ -10,7 +10,7 @@ total 272
 -rw-r--r--  1 pisan  NETID\Domain Users   6189 Sep 16 10:56 Python.md
 -rw-r--r--  1 pisan  NETID\Domain Users    481 Sep 25 12:18 _Footer.md
 -rw-r--r--  1 pisan  NETID\Domain Users     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--  1 pisan  NETID\Domain Users      0 Sep 25 12:51 all-files.txt
+-rw-r--r--  1 pisan  NETID\Domain Users      0 Sep 27 13:00 all-files.txt
 -rw-r--r--  1 pisan  NETID\Domain Users   4603 Sep 25 11:38 c-style-tips.md
 -rw-r--r--  1 pisan  NETID\Domain Users    496 Sep 16 10:56 clang-tidy-template.md
 -rw-r--r--  1 pisan  NETID\Domain Users   1720 Sep 16 10:56 cpp-compilation-flags.md
