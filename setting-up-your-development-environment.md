@@ -15,23 +15,22 @@ MSYS2 is normally installed in `C:\msys64\` and only uses that directory, so you
 ![environment variables](https://github.com/pisanorg/w/wiki/files/environment-variables.jpg)
 2. Install MSYS2 from https://www.msys2.org/ Follow the instructions on the page to make sure all the packages are updated.
 
-2. Using the MSYS2 terminal, install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
+3. Using the MSYS2 terminal, install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
 ```
 pacman -S --needed base-devel mingw-w64-i686-toolchain mingw-w64-x86_64-toolchain mingw-w64-i686-cmake mingw-w64-x86_64-cmake
 ```
 
 At this point you should be able to execute `g++ --version` to confirm the compiler is installed and you can setup CLion.
 ![clion gcc setup](https://github.com/pisanorg/w/wiki/files/clion-gcc.jpg)
-3. (Optional) `clang++` is a newer compiler that works faster than `g++`. Install it using
+
+4. (Optional) `clang++` is a newer compiler that works faster than `g++`. Install it using
 ```
 pacman -S --needed mingw-w64-x86_64-clang mingw-w64-x86_64-clang-analyzer mingw-w64-x86_64-clang-tools-extra mingw-w64-x86_64-lldb mingw-w64-x86_64-llvm
 ```
 At this point you should be able to execute `clang++ --version` to confirm the compiler is installed
 ![clion clang setup](https://github.com/pisanorg/w/wiki/files/clion-clang.jpg)
 
-3. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
-
-4. Make sure the compilers are installed, try `which g++` to find the location of g++
+5. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
 
 
 ## Mac
@@ -59,23 +58,21 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -Wall -Wextra -Wno-sign-compare")
 ```
 
 4. Add Ctrl-R as a Clion shortcut for Run
-5. Ctrl-I as Auto-Indent Lines (instead or inaddition to Ctrl-Alt-I)
-6. Check that you can use different toolchaings
-- g++ for regular Windows development
-- wsl for compiling things under ubuntu and using valgrind
+5. Ctrl-I as Auto-Indent Lines (instead or in addition to Ctrl-Alt-I)
+6. Check that you can use different toolchains
+- g++ or clang++ for regular Windows development
 - Visual Studio's compiler -- if necessary
 
 7. If you are using GitHub
+Install Github Desktop from https://desktop.github.com/
 Download gitignore for JetBrains.CLion from https://github.com/github/gitignore/tree/master/Global and save it to ~/.gitignore_global
+```
 File > Settings > Plugins -- enable GitHub and Git Integration plugins
 File > Settings > Version Control > GitHub -- add your github account
-File > Settings > Version Control > Git -- add executable to git program, something like c:\msys64\usr\bin\git.exe
+```
 
 Confirm that Using VCS menu option, files can be committed and pushed to repository
-If you have installed WSL (Windows Subsystem for Linux)
-Follow instructions on https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-clion.html and https://blog.jetbrains.com/clion/2018/01/clion-and-linux-toolchain-on-windows-are-now-friends/ to setup ubuntu-clion connection
-sudo apt-get install cmake gcc clang gdb build-essential
-wget https://raw.githubusercontent.com/JetBrains/clion-wsl/master/ubuntu_setup_env.sh && bash ubuntu_setup_env.sh
+
 
 
 
