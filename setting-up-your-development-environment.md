@@ -12,7 +12,7 @@ MSYS2 is normally installed in `C:\msys64\` and only uses that directory, so you
 
 1. Right Click on `Start > System > Search` for View Advanced System Settings > Environment Variables, Add new user variable HOME with %USERPROFILE% - this will make Msys2 start in the windows directory (if you do this after installing Msys2, move files from C:\msys64\home\pisan to  C:\Users\pisan manually https://github.com/valtron/llvm-stuff/wiki/Set-up-Windows-dev-environment-with-MSYS2 
 
-![environment variables](/files/environment-variables.jpg)
+![environment variables](https://github.com/pisanorg/w/wiki/files/environment-variables.jpg)
 2. Install MSYS2 from https://www.msys2.org/ Follow the instructions on the page to make sure all the packages are updated.
 
 2. Using the MSYS2 terminal, install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
@@ -21,12 +21,13 @@ pacman -S --needed base-devel mingw-w64-i686-toolchain mingw-w64-x86_64-toolchai
 ```
 
 At this point you should be able to execute `g++ --version` to confirm the compiler is installed and you can setup CLion.
-
+![clion gcc setup](https://github.com/pisanorg/w/wiki/files/clion-gcc.jpg)
 3. (Optional) `clang++` is a newer compiler that works faster than `g++`. Install it using
 ```
 pacman -S --needed mingw-w64-x86_64-clang mingw-w64-x86_64-clang-analyzer mingw-w64-x86_64-clang-tools-extra mingw-w64-x86_64-lldb mingw-w64-x86_64-llvm
 ```
 At this point you should be able to execute `clang++ --version` to confirm the compiler is installed
+![clion clang setup](https://github.com/pisanorg/w/wiki/files/clion-clang.jpg)
 
 3. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
 
