@@ -24,6 +24,11 @@ pip install --upgrade pip
 5. Make sure the compilers are installed, try `which g++` to find the location of g++
 6. You can configure Putty under Windows as well as ssh under Msys2 to use public/private keys to allow login without using password. Run `C:\Program Files\PuTTY\puttygen.exe` to generate a private key. Save it to your windows machine. Copy the "public key" (starts with ssh-rsa ....). On the linux server, such as `uw1-320-01.uwb.edu`, edit the file `~/.ssh/authorized_keys` and paste the "public key" to this file. Configure Putty on windows to use your netid as the auto-login username (under Connection > Data) and Connection > SSH > Auth should have the private key file for authentication. You can now login to uw1-320-01 without entering a password. Repeat editing the authorized_keys file for each of the CSS Linux machines as needed.
 
+## Cygwin (Windows)
+
+An alternate to MSys2. Download page at https://www.cygwin.com/ and tutorial to get g++ compiler at https://cs.calvin.edu/courses/cs/112/resources/installingEclipse/cygwin/
+
+
 ## Mac
 Mac relies on Xcode for compilers or you can install g++ and gcc via brew
 
