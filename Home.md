@@ -22,6 +22,8 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 
 [Some quirks and general tips about IDEs](./ide-tips)
 
+[Setting up your development environment](./setting-up-your-development-environment) - The information is a bit dated, but might still be useful.
+
 - [CLion](https://www.jetbrains.com/clion/) IDE for C++
 - [IntelliJ](https://www.jetbrains.com/idea/) IDE for Java
 - [Code::Blocks](http://www.codeblocks.org/)  - a free basic IDE for C++
