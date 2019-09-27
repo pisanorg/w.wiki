@@ -14,7 +14,7 @@ MSYS2 is normally installed in `C:\msys64\` and only uses that directory, so you
 
 2. Install MSYS2 from https://www.msys2.org/ Follow the instructions on the page to make sure all the packages are updated.
 
-2.  Install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
+2. Using the MSYS2 terminal, install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
 ```
 pacman -S --needed base-devel mingw-w64-i686-toolchain mingw-w64-x86_64-toolchain mingw-w64-i686-cmake mingw-w64-x86_64-cmake
 ```
