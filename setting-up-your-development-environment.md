@@ -11,13 +11,12 @@ CLion relies on external programs for compilation which means you need to have g
 
 1. Right Click on `Start > System > Search` for View Advanced System Settings > Environment Variables, Add new user variable HOME with %USERPROFILE% - this will make Msys2 start in the windows directory (if you do this after installing Msys2, move files from C:\msys64\home\pisan to  C:\Users\pisan manually https://github.com/valtron/llvm-stuff/wiki/Set-up-Windows-dev-environment-with-MSYS2 
 
-2. Install Git for Windows https://git-scm.com/downloads
+Follo winstructions from https://www.devdungeon.com/content/install-gcc-compiler-windows-msys2-cc
 
-3. Install MSys2 https://www.msys2.org/ on default directory C:\msys64 Follow the instructions on the web page, especially about 'pacman -Syu' to update package database and core system
+3. Install 64 bit MSYS2 from https://www.msys2.org/ It should install into `C:\msys64` Follow the instructions to update packages using `pacman -Syu`, restarting MSYS2 and running it again to update the rest using `pacman -Syu`
 
 ```
-pacman -S --needed mingw-w64-x86_64-emacs mingw64/mingw-w64-x86_64-gcc python3 mingw64/mingw-w64-x86_64-putty mingw64/mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain msys/unzip python3-pip mingw32/mingw-w64-i686-make msys/git
-pip install --upgrade pip
+pacman -S --needed mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain msys/unzip 
 ```
 
 4. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
