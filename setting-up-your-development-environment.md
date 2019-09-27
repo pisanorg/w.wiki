@@ -1,31 +1,33 @@
 # Setting up your Development Environment
 
-**The below information is a bit dated (was written in 2018), but included here as it might still be useful for many people.**
-
 Setting up your development environment is not a quick task, but if done right it can save you hundreds of hours.
 
 My preferred development environment for C++ is CLion running on Mac. I have also included details of my Windows development environment since lots of people use Windows. Visual Studio, Eclipse and other IDEs have similar features to CLion, so modify the instructions as needed to get the same functionality.
 
 ## Msys2 (Windows)
-CLion relies on external programs for compilation which means you need to have g++ and gcc already installed. There are multiple options (MinGw, Cygwin, etc) but my preferred one is Msys2 which provides a unix like environment under Windows. It also helps install additional programs easily.
+CLion relies on external programs for compilation which means you need to have `g++` and `gcc` already installed. There are multiple options (MinGw, Cygwin, etc) but my preferred one is Msys2 which provides a Unix like environment under Windows. It also helps install additional programs easily.
+
+MSYS2 is normally installed in `C:\msys64\` and only uses that directory, so you can delete the directory and restart if needed. It does not touch any other files or directories under windows.
+
 
 1. Right Click on `Start > System > Search` for View Advanced System Settings > Environment Variables, Add new user variable HOME with %USERPROFILE% - this will make Msys2 start in the windows directory (if you do this after installing Msys2, move files from C:\msys64\home\pisan to  C:\Users\pisan manually https://github.com/valtron/llvm-stuff/wiki/Set-up-Windows-dev-environment-with-MSYS2 
 
-Follo winstructions from https://www.devdungeon.com/content/install-gcc-compiler-windows-msys2-cc
-
-3. Install 64 bit MSYS2 from https://www.msys2.org/ It should install into `C:\msys64` Follow the instructions to update packages using `pacman -Syu`, restarting MSYS2 and running it again to update the rest using `pacman -Syu`
-
+2. Install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
 ```
-pacman -S --needed mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain msys/unzip 
+pacman -S --needed base-devel mingw-w64-i686-toolchain mingw-w64-x86_64-toolchain mingw-w64-i686-cmake mingw-w64-x86_64-cmake
 ```
 
-4. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
-5. Make sure the compilers are installed, try `which g++` to find the location of g++
-6. You can configure Putty under Windows as well as ssh under Msys2 to use public/private keys to allow login without using password. Run `C:\Program Files\PuTTY\puttygen.exe` to generate a private key. Save it to your windows machine. Copy the "public key" (starts with ssh-rsa ....). On the linux server, such as `uw1-320-01.uwb.edu`, edit the file `~/.ssh/authorized_keys` and paste the "public key" to this file. Configure Putty on windows to use your netid as the auto-login username (under Connection > Data) and Connection > SSH > Auth should have the private key file for authentication. You can now login to uw1-320-01 without entering a password. Repeat editing the authorized_keys file for each of the CSS Linux machines as needed.
+At this point you should be able to execute `g++ --version` to confirm the compiler is installed and you can setup CLion.
 
-## Cygwin (Windows)
+3. (Optional) `clang++` is a newer compiler that works faster than `g++`. Install it using
+```
+pacman -S --needed mingw-w64-x86_64-clang mingw-w64-x86_64-clang-analyzer mingw-w64-x86_64-clang-tools-extra mingw-w64-x86_64-lldb mingw-w64-x86_64-llvm
+```
+At this point you should be able to execute `clang++ --version` to confirm the compiler is installed
 
-An alternate to MSys2. Download page at https://www.cygwin.com/ and tutorial to get g++ compiler at https://cs.calvin.edu/courses/cs/112/resources/installingEclipse/cygwin/
+3. Run `c:\msys64\mingw64.exe` to get started and pin it to the taskbar for future
+
+4. Make sure the compilers are installed, try `which g++` to find the location of g++
 
 
 ## Mac
