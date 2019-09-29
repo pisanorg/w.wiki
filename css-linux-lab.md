@@ -28,6 +28,8 @@ Install a program to transfer your files and make sure you can connect to `uw1-3
 - For Windows, to transfer files you can also use WinSCP https://winscp.net/eng/download.php
 - For Mac or Windows, FileZilla https://filezilla-project.org/
 
+SFTP uses port 22 which you might have to specify on some programs.
+
 ### 3. Compile your program
 
 Before you can compile your program on the linux machine, you need a terminal window.
