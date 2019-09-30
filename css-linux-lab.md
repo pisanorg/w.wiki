@@ -20,7 +20,7 @@ If you are on-campus, you already have a secure connection. If you are working f
 
 Download and install Husky OnNet https://itconnect.uw.edu/connect/uw-networks/about-husky-onnet/use-husky-onnet/
 
-### 2. Transfer your files
+### 2a. Transfer your files
 
 Install a program to transfer your files and make sure you can connect to `uw1-320-lab.uwb.edu`. FTP (file transfer protocol) is one of the oldest protocols for the internet for transferring files. SFTP is the secure FTP protocol. The recommended programs are:
 
@@ -29,6 +29,16 @@ Install a program to transfer your files and make sure you can connect to `uw1-3
 - For Mac or Windows, FileZilla https://filezilla-project.org/
 
 SFTP uses port 22 which you might have to specify on some programs.
+
+### 2b. Transfer your files
+
+If you are on the UW wifi or if you have a fast internet connection with Husky OnNet (VPN) running, you can also mount U drive. Mounting U drive lets you see U drive as if it was on your local computer. You can then drag files into any folder in U drive.
+
+- For Windows, in File Explorer, enter `\\udrive.uw.edu`. If all goes well, you should see U drive as Network folder in File Explorer. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
+
+- For Mac, in Finder, choose menu option `Go > Connect to Server` and enter `smb://udrive.uw.edu`. If all goes well, you should see U drive as Network folder in the Sidebar of Finder.
+
+- For Unix, you might have to search the internet. [Here](https://unix.stackexchange.com/questions/62677/best-way-to-mount-remote-folder) is an article to get you started.
 
 ### 3. Compile your program
 
