@@ -34,11 +34,13 @@ SFTP uses port 22 which you might have to specify on some programs.
 
 If you are on the UW wifi or if you have a fast internet connection with Husky OnNet (VPN) running, you can also mount U drive. Mounting U drive lets you see U drive as if it was on your local computer. You can then drag files into any folder in U drive.
 
-- For Windows, in File Explorer, enter `\\udrive.uw.edu`. If all goes well, you should see U drive as Network folder in File Explorer. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
+- For Windows, in `File Explorer`, select `This PC` on the left hand side, and then on the Computer tab, select `Map Network Drive` https://support.microsoft.com/en-us/help/4026635/windows-map-a-network-drive. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
 
-- For Mac, in Finder, choose menu option `Go > Connect to Server` and enter `smb://udrive.uw.edu`. If all goes well, you should see U drive as Network folder in the Sidebar of Finder.
+- For Mac, in Finder, choose menu option `Go > Connect to Server` (shortcut Option-K) and enter `smb://udrive.uw.edu`. If all goes well, you should see U drive as Network folder in the Sidebar of Finder.
 
 - For Unix, you might have to search the internet. [Here](https://unix.stackexchange.com/questions/62677/best-way-to-mount-remote-folder) is an article to get you started.
+
+Mapping of files from U drive to your PC requires a secure connection and high-speed internet. May not work reliably from off-campus. Once files are mapped, you can move files around, but you cannot execute commands on the linux machine this way, so you will still need to use Terminal and ssh to compile your program and run your program on the server.
 
 ### 3. Compile your program
 
@@ -151,23 +153,6 @@ which will complete to ucourses. This allows us to type the starting letters and
 `cat /etc/passwd` -- print the file /etc/passwd which has information on all users on this system
 
 `grep ma /etc/passwd` -- print all the lines in /etc/passwd that has the string `ma` in it
-
-## udrive - the shared drive for all linux machines
-
-When you login to `uw1-320-lab.uwb.edu`, you are actually logging into one of the 15 workstations. If you wanted to login to a specific workstation, you could use `uw1-320-10.uwb.edu` but we often don't care since all the workstations share the same underlying filesystem, from `udrive.uw.edu`, regardless of which one we login to.
-
-You can also map the `udrive` on your PC which will allow you to see the files directly. You still need a secue connection.
-
-For Windows, in File Explorer, select `This PC` on the left hand side, and then on the Computer tab, select `Map Network Drive` https://support.microsoft.com/en-us/help/4026635/windows-map-a-network-drive
-
-For Mac, in Finder, choose Go -> Connect to Server (shortcut Option-K). The server address is `smb://udrive.uw.edu`. Once it is mapped, you should be able to see your files in Finder, copy and delete files just like you would on your computer.
-
-Mapping of files from udrive to your PC requires a secure connection
-and high-speed internet. May not work reliably from off-campus. Once
-files are mapped, you can move files around, but you cannot execute
-commands on the linux machine this way, so you will still need to use
-Terminal and ssh to compile your program and run your program on the
-server.
 
 ## Unix Shell
 
