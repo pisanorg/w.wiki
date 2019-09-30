@@ -7,12 +7,25 @@ Connecting to the CSS Lab machines is similar to connecting to homer (one of the
 
 [UWB ACM](https://uwbacm.com/) runs linux workshop in the beginning of the quarter. Their [GitHub page](https://github.com/UWB-ACM) has good information.
 
-[CSS Linux Lab Wiki](http://depts.washington.edu/cssuwb/wiki/linux_lab) has a list of installed softwarte and other goodies.
+[CSS Linux Lab Wiki](http://depts.washington.edu/cssuwb/wiki/linux_lab) has a list of installed software and other goodies.
 
 To work on the Linux machines, you need to 1) Establish a secure connection, 2) Transfer your files, and 3) Compile your program.
 
 A video demonstrating how to connect is available for [Mac](https://youtu.be/GXepXdYn2Xg) and [Windows](https://youtu.be/MnVFQtyPs38)
 
+
+***
+
+CSS Linux Lab is moving **from one cloud to another** in Winter 2020. Follow the instructions below to connect to the old CSS Linux Lab with machines named `uw1-320-XX` where `XX` stands for a machine number `01-15`.
+
+To connect to the new CSS Linux Lab, with machines named `csslabX.uwb.edu` where `X` stands for machine number `1-12`, follow the instructions below with the new machine names. If you connect to `csslab1` (or any of its siblings) AND you want to use `clang++` and `clang-tidy`, after you log in, execute the following command to use the new toolset.
+
+```
+$ scl enable llvm-toolset-7.0 bash
+$ which clang++
+```
+
+***
 
 ### 1. Establish a secure connection
 
