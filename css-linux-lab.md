@@ -34,7 +34,7 @@ SFTP uses port 22 which you might have to specify on some programs.
 
 If you are on the UW wifi or if you have a fast internet connection with Husky OnNet (VPN) running, you can also mount U drive. Mounting U drive lets you see U drive as if it was on your local computer. You can then drag files into any folder in U drive.
 
-- For Windows, in `File Explorer`, select `This PC` on the left hand side, and then on the Computer tab, select `Map Network Drive` https://support.microsoft.com/en-us/help/4026635/windows-map-a-network-drive. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
+- For Windows, in `File Explorer`, select `This PC` on the left hand side, and then on the Computer tab, select `Map Network Drive` to map `udrive.uw.edu` https://support.microsoft.com/en-us/help/4026635/windows-map-a-network-drive. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
 
 - For Mac, in Finder, choose menu option `Go > Connect to Server` (shortcut Option-K) and enter `smb://udrive.uw.edu`. If all goes well, you should see U drive as Network folder in the Sidebar of Finder.
 
