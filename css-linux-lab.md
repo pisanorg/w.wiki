@@ -44,6 +44,19 @@ Install a program to transfer your files and make sure you can connect to `uw1-3
 - For Windows, MobaXterm allows shell access as well as an easy way to transfer files, download from https://mobaxterm.mobatek.net/
 - For Windows, to transfer files you can also use WinSCP https://winscp.net/eng/download.php
 - For Mac or Windows, FileZilla https://filezilla-project.org/
+- On Mac and Unix, you can also use the terminal to transfer your files
+```
+$ scp -pr myprojectfolder netid@uw1-320-01.uwb.edu:
+```
+
+`-p` flag preserves file permissions, so files that are executable are still executable on the CSS Linux Lab after copying.
+
+`-r` flag makes it recursive, so everything in myprojectfolder will get copied.
+
+`netid@uw1-320-01.uwb.edu:` where `netid` has to be replaced by your actual UW netid is the destination. The final `:` (colon) is important. If you forget it, `scp` will just make a local copy of `myprojectfolder`. You could also indicate the exact folder destination, if you know the directory structure on the CSS Linux Lab machine, using:
+```
+$ scp -pr myprojectfolder netid@uw1-320-01.uwb.edu:courses/css343/ass1/
+```
 
 SFTP uses port 22 which you might have to specify on some programs.
 
