@@ -31,34 +31,35 @@ Now that you have access to `.clang-tidy`, you can run it using
 $ clang-tidy *.cpp -- -std=c++14
 ```
 
-The above command will run `clang-tidy` with the default checks. To configure `clang-tidy` to enable or disable additional checks, we need to use `.clang-options` file. More detailed explanation on on configuring `clang-tidy` is on the [C++ Style Tips](c-style-tips) page.
+The above command will run `clang-tidy` with the default checks. To configure `clang-tidy` to enable or disable additional checks, we need to use `.clang-tidy` (that is dot clang tidy) file. More detailed explanation on on configuring `clang-tidy` is on the [C++ Style Tips](c-style-tips) page.
 
-While we can write a `.clang-options` from scratch, it is probably easier to get an existing one and then modify it. We can make a copy of some starter code, such as 342 assignment-1, and use the `.clang-options` from there.
+While we can write a `.clang-tidy` from scratch, it is probably easier to get an existing one and then modify it. We can make a copy of some starter code, such as 342 assignment-1, and use the `.clang-tidy` from there.
 
 ```bash
 $ git clone https://github.com/pisan342/ass1-starter
 ```
 
-The above command will create a directory named `ass1-starter` code with `.clang-options`, `simplecompile.sh` as well as other files which you can safely ignore unless you are doing the assignment.
+The above command will create a directory named `ass1-starter` code with `.clang-tidy`, `simplecompile.sh` as well as other files which you can safely ignore unless you are doing the assignment.
 
-Once you have copied the `.clang-options` to your own project directory, you can edit it (if needed). To run `clang-tidy` you can now use
+Once you have copied the `.clang-tidy` to your own project directory, you can edit it (if needed). To run `clang-tidy` you can now use
 
 ```bash
 $ clang-tidy *.cpp -- -std=c++14
 ```
 
-and it should follow the configuration options from `.clang-options` file.
+and it should follow the configuration options from `.clang-tidy` file.
 
 It is generally a good idea to document which checks you have disabled in the `README.md` file for your project. The [C++ Style Tips](c-style-tips) page has several examples. Reasons can go from "don't know any other way to do it" to "I like compact code, so I do not want readability-braces checks"
 
-A copy of the `.clang-options` file from xxx is included below for convenience. Yes, it is a very very long line of disabling lots of checks!
+A copy of the `.clang-tidy` file from https://github.com/pisan342/ass1-starter is included below for convenience. Yes, it is a very very long line of disabling lots of checks!
 
 The below configuration follows the [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html) where variables are `CamelCase` (e.g. `int NumberOfBooks;`). Other standards, such as [Google Style Guide](http://google.github.io/styleguide/) require variables to be in `snake_case` (e.g. `int number_of_books;`)
 
 Life is too short to argue about style, so sticking to LLVM Style as it is one of the larger open source groups.
 
-- For CSS 342, when students are first starting C++ programming, I recommend LLVM.
-- For CSS 343, when students are doing more advanced C++ programming, I recommend starting with LLVM and then modifying `.clang-options` as needed.
+- For CSS 342, when students are first starting C++ programming, I recommend LLVM. It is a good starting point and we can be a bit more lenient in terms of style in 342.
+
+- For CSS 343, when students are doing more advanced C++ programming, I recommend starting with LLVM and then modifying `.clang-tidy` as needed.
 
 ```
 # Configuration options for clang-tidy
