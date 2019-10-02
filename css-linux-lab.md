@@ -33,7 +33,11 @@ If you are on-campus, you already have a secure connection. If you are working f
 
 Download and install Husky OnNet https://itconnect.uw.edu/connect/uw-networks/about-husky-onnet/use-husky-onnet/
 
-### 2a. Transfer your files
+### 2. Transfer your files
+
+UW provides [U Drive](https://itconnect.uw.edu/wares/online-storage/u-drive-central-file-storage-for-users/) with up to 50GB of storage space. You can access the U Drive multiple ways (see link above). When you log in to the CSS Linux Lab if all is working well, U Drive should appear as a directory (aka folder).
+
+#### 2a. Transfer your files
 
 Install a program to transfer your files and make sure you can connect to `uw1-320-lab.uwb.edu`. FTP (file transfer protocol) is one of the oldest protocols for the internet for transferring files. SFTP is the secure FTP protocol. The recommended programs are:
 
@@ -43,7 +47,7 @@ Install a program to transfer your files and make sure you can connect to `uw1-3
 
 SFTP uses port 22 which you might have to specify on some programs.
 
-### 2b. Transfer your files
+#### 2b. Transfer your files
 
 If you are on the UW wifi or if you have a fast internet connection with Husky OnNet (VPN) running, you can also mount [U drive](https://itconnect.uw.edu/wares/online-storage/u-drive-central-file-storage-for-users/). Mounting U drive lets you see U drive as if it was on your local computer. You can then drag files into any folder in U drive.
 
