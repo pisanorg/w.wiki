@@ -105,6 +105,14 @@ or
 clang++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
 ```
 
+or if you have `simplecompile.sh` for your program
+
+or
+
+```
+./simplecompile.sh
+```
+
 Make sure that your program works as expected. Do not type the `>` sign. That is the shell prompt. Depending on your configuration you might see `$` instead.
 
 ```bash
