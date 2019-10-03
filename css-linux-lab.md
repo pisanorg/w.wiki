@@ -98,22 +98,20 @@ Using your FTP program (WinSCP or FileZilla), transfer your program, let's call 
 
 Compile your program using
 ```
-g++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
+$ g++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
 ```
 or
 ```
-clang++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
+$ clang++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
 ```
 
 or if you have `simplecompile.sh` for your program
 
-or
-
 ```
-./simplecompile.sh
+$ ./simplecompile.sh
 ```
 
-Make sure that your program works as expected. Do not type the `>` sign. That is the shell prompt. Depending on your configuration you might see `$` instead.
+Make sure that your program works as expected. Do not type the `$` sign. That is the shell prompt. Depending on your configuration you might see `>` instead.
 
 ```bash
 > ls -al
@@ -121,6 +119,17 @@ Make sure that your program works as expected. Do not type the `>` sign. That is
 ```
 
 Assuming your program compiled without warnings and executed as expected. Let's create an output file that shows it all.
+
+If you have `simplecompile.sh` for your program
+
+```
+$ ./simplecompile.sh > output.txt 2>&1
+```
+
+The above command runs `simplecompile.sh`, `>` redirects all text that would normally go to standard output (STDOUT) to the file `output.txt`. The `2>&1` redirects all text that would go to standard error (STDERR) to the file `output.txt`. When you run `simplecompile.sh` just by itself, both STDOUT and STDERR gets printed on the console together.
+
+an alternative using basic unix commands is as follows:
+
 ```bash
 > script output.txt
 > g++ -std=c++14 -g -Wall -Wextra hello.cpp -o hello
