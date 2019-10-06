@@ -13,7 +13,8 @@ You can install `clang-tidy` on your personal computer or use it in the CSS Linu
 ```bash
 $  scl enable llvm-toolset-7.0 bash
 ```
-Unfortunately, this command is difficult to remember and it has to be done every time you want to use `clang++` and `clang-tidy`. My simple solution is to add the following line to the bottom of my `.bashrc` file on the new CSS Linux Lab machines to serve as a reminder each time I log in.
+Unfortunately, this command is difficult to remember and it has to be done **every time** you want to use `clang++` and `clang-tidy`. My simple solution is to add the following line to the bottom of my `.bash_profile` file on the new CSS Linux Lab machines to serve as a reminder each time I log in. Hint: `.bash_profile` gets executed for login shells, while `.bashrc` is executed for interactive non-login shells. If you put an `echo` command in `.bashrc`, it will interfere with `scp` and possibly other programs!
+
 
 ```bash
 echo "============================================================"
