@@ -18,7 +18,7 @@ A video demonstrating how to connect is available for [Mac](https://youtu.be/GXe
 
 CSS Linux Lab is moving **from one cloud to another** in Winter 2020. Follow the instructions below to connect to the old CSS Linux Lab with machines named `uw1-320-XX` where `XX` stands for a machine number `01-15`.
 
-To connect to the new CSS Linux Lab, with machines named `csslabX.uwb.edu` where `X` stands for machine number `1-12`, follow the instructions below with the new machine names. If you connect to `csslab1` (or any of its siblings) AND you want to use `clang++` and `clang-tidy`, after you log in, execute the following command to use the new toolset.
+To connect to the new CSS Linux Lab, with machines named `csslabX.uwb.edu` where `X` stands for machine number `1-12`, follow the instructions below with the new machine names. If you connect to `csslab1` (or any of its siblings) AND you want to use `clang++` and `clang-tidy`, after you log in, execute the following command to use the new toolset. You will have to execute this command **every time** you log in and want to use `clang++`
 
 ```
 $ scl enable llvm-toolset-7.0 bash
