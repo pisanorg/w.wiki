@@ -53,8 +53,8 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 Resources specific to different courses.
 
 - [Discord](https://discord.gg/5mEm92e) - discussion areas for all my courses
-- [CSS 132/133 Computer Programming for Engineers I & II]
-- [CSS 342/343 Data Structures, Algorithms, and Discrete Mathematics I & II]
+- [CSS 132/133 Computer Programming for Engineers I & II] See C++ resources
+- [CSS 342/343 Data Structures, Algorithms, and Discrete Mathematics I & II] See C++ resources
 - [CSS 382 Introduction to Artificial Intelligence](./css382)
 - [CSS 385 Introduction to Game Development](./css385)
 - [CSS 430 Operating Systems]
