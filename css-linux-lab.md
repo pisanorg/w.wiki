@@ -201,6 +201,10 @@ which will complete to ucourses. This allows us to type the starting letters and
 
 `grep ma /etc/passwd` -- print all the lines in /etc/passwd that has the string `ma` in it
 
+`du -sh ~` -- display the disk usage as summary (`-s`) in a human readable format (`-h`) of the user's home directory (`~`). Useful to find out if you are close to disk quota. U-drive[1](https://www.uwb.edu/it/service-catalog/file-storage/uw-hosted-storage/uw-udrive), [2](https://itconnect.uw.edu/wares/online-storage/u-drive-central-file-storage-for-users/) has 50 GB quota. The B-drive (network drive for the csslabX machines) has a 2 GB quota.
+
+`sftp <netid>@sftp.udrive.uw.edu:udrive` -- connect to U-Drive using the secure ftp protocol. Change into the `udrive` directory which should have the user's files. You can then use `ls` to list files, `get <filename>` to transfer a file to the local computer, `get -r <directory>` to transfer a directory to the local computer.
+
 ## Unix Shell
 
 The unix shell is itself a program with lots of functionality. A comprehensive guide can be found from [GNU](https://www.gnu.org/software/bash/manual/html_node/Command-Line-Editing.html) page and a short reference list is available from http://teohm.com/blog/shortcuts-to-move-faster-in-bash-command-line/ but the important ones are
