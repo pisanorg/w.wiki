@@ -25,6 +25,8 @@ $ scl enable llvm-toolset-7.0 bash
 $ which clang++
 ```
 
+See [Using clang-tidy in CSS Linux Lab](clang-tidy) on how you can add a reminder to yourself by placing this command in your `.bash_profile` file, so you can easily remember to type it before you try to use `clang++`
+
 ***
 
 ### 1. Establish a secure connection
