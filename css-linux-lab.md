@@ -239,7 +239,7 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -Wall -Wextra -Wno-sign-compare")
 add_executable(factorial main.cpp factorialtest.cpp factorial.cpp)
 ```
 
-You can execute `cmake CMakelists.txt` to get a [239 line Makefile](/files/sample-Makefile.txt)
+You can execute `cmake CMakelists.txt` to get a [239 line Makefile](files/sample-Makefile.txt)
 
 If you want to learn about MakeFiles, there are multiple tutorials available (e.g [1](https://www.cs.fsu.edu/~myers/howto/makefiles.txt), [2](https://web.stanford.edu/class/cs193d/handouts/make.pdf), [3](http://mrbook.org/blog/tutorials/make/), etc)
 
