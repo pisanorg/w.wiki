@@ -219,7 +219,29 @@ CTRL-Y  - yank line (paste it back)
 
 ## Makefiles
 
-Under unix you can use a `Makefile` to compile your programs. There are multiple tutorials on Makefiles available on the internet (e.g [1](https://www.cs.fsu.edu/~myers/howto/makefiles.txt), [2](https://web.stanford.edu/class/cs193d/handouts/make.pdf), [3](http://mrbook.org/blog/tutorials/make/), etc)
+Under unix you can use a `Makefile` to compile your programs. 
+
+In most cases, you should not write a Makefile by hand. There are lots of programs that will generate a Makefile for you.
+
+For example, given a `CMakeLists.txt` file with the following content
+```
+# CSS Linux Lab only has cmake 3.5
+cmake_minimum_required(VERSION 3.5)
+
+project(factorial)
+
+# Minimum c++14
+set(CMAKE_CXX_STANDARD 14)
+
+# have compiler give warnings, but not for signed/unsigned
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -Wall -Wextra -Wno-sign-compare")
+
+add_executable(factorial main.cpp factorialtest.cpp factorial.cpp)
+```
+
+You can execute `cmake CMakelists.txt` to get a [239 line Makefile](/files/sample-Makefile.txt)
+
+If you want to learn about MakeFiles, there are multiple tutorials available (e.g [1](https://www.cs.fsu.edu/~myers/howto/makefiles.txt), [2](https://web.stanford.edu/class/cs193d/handouts/make.pdf), [3](http://mrbook.org/blog/tutorials/make/), etc)
 
 Here is a simple Makefile:
 ```
