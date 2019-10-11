@@ -7,6 +7,7 @@ Code is read (and debugged) much more than it is written, so we need to establis
 ## Books
 - [StackOverFlow: The Definitive C++ Book Guide and List](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
 - [Software Design Using C++: An online Book](https://cis.stvincent.edu/html/tutorials/swd/index.html)
+- Grokking Algorithms [video](https://alliance-primo.hosted.exlibrisgroup.com/permalink/f/kjtuig/CP71290888080001451) and [ebook](https://alliance-primo.hosted.exlibrisgroup.com/permalink/f/kjtuig/CP71290801620001451) (restricted to UW)
 
 ### UW Books
 
