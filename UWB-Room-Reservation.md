@@ -9,8 +9,18 @@ Not all conference rooms, such as UW1-260M, are listed on the web page either du
 To reserve these rooms you can use Web based Outlook via https://outlook.office.com/calendar/view/week You may also be able to use Windows/Mac based Outlook, but the interface for these programs keep changing with different versions, so I prefer to use the web based version.
 
 - Go to https://outlook.office.com/calendar/view/week
-- Import Calendar > From directory  and search for the correct calendar. Some common ones are:
-    - Conference Room UW1-260 UWB r_rm.uwb.0024@uw.edu
+- Import Calendar > From directory  and search for the correct calendar. The search function is not the best, so you may have to experiment with partial matches to find and import the room calendar. Some common ones are:
+    - Conference Room UW1-260 UWB r_rm.uwb.0044@uw.edu (seats 8)
+    - Conference Room UW1-370 UWB r_rm.uwb.0021@uw.edu (seats 18)
+    - Conference Room UW1-361 UWB r_rm.uwb.0020@uw.edu (seats 30)
+    - UWB.Conference Room DISC 352-F r_rm.uwb.0009@uw.edu (seats 8)
+- Once a calendar is imported, you will be able to see it on the left side under "People's calendar". The check mark for each calendar can be toggled to show/hide that specific calendar.
+- Everybody can see if a room is booked or not, but only members that are allowed to reserve that room can see the details of each event. For UW1-260M this is determined by membership to group https://groups.uw.edu/group/uw_bothell_o365_rcal_uw1-260 Other rooms have similar groups that determine reservation privileges.
+- Now that you can see the existing bookings for a room, you can click on the calendar to create an event. As part of the event, click on "Search for Room or Location" and the list of rooms that are available should come up as "suggested rooms". When you click "Send", the request will be sent to the reservation system.
+- The reservation system can respond in several ways
+     - If you are member of the group that is allowed to make a reservation, you will get an email "Accepted: Title Of Event"
+     - If you are **not** member of the group that is allowed to make a reservation, you will get an email "Declined: Title Of Event". Your reservation will be removed from the calendar.
+     - If the reservation system glitches, you will not get an email. Your reservation will remain on the calendar as "Tentative"
 
 
 
