@@ -48,6 +48,7 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 - [CSS Linux Lab](css-linux-lab) - connecting to UWB linux lab and unix help
 - [Using clang-tidy](clang-tidy-usage) in CSS Linux Lab
 - [Creating a zip file](creating-a-zipfile) - to submit to Canvas
+- [UWB Room Reservation](UWB-Room-Reservation) system
 
 ## Courses
 Resources specific to different courses.
