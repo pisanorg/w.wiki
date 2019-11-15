@@ -11,7 +11,7 @@ total 328
 -rw-r--r--   1 pisan  1816340015   3852 Nov 15 10:34 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  1816340015     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--   1 pisan  1816340015      0 Nov 15 10:38 all-files.txt
+-rw-r--r--   1 pisan  1816340015      0 Nov 15 10:42 all-files.txt
 -rw-r--r--   1 pisan  1816340015   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015    496 Sep 16 10:56 clang-tidy-template.md
 -rw-r--r--   1 pisan  1816340015   5355 Oct 11 11:17 clang-tidy-usage.md
@@ -41,4 +41,3 @@ total 14552
 -rw-r--r--@ 1 pisan  1816340015   127384 Sep 25 12:48 code-blocks-screenshot.png
 -rwxr-xr-x@ 1 pisan  1816340015   120871 Sep 27 13:01 environment-variables.jpg
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
- 
