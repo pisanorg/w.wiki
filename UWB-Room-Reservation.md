@@ -22,6 +22,18 @@ To reserve these rooms you can use Web based Outlook via https://outlook.office.
      - If you are **not** member of the group that is allowed to make a reservation, you will get an email "Declined: Title Of Event". Your reservation will be removed from the calendar.
      - If the reservation system glitches, you will not get an email. Your reservation will remain on the calendar as "Tentative"
 
+## Quirks
+
+- Once a room reservation is made, the room is tentatively booked which is difficult to differentiate from an accepted reservation when looking at the calendar. The "Accepted/Rejected" email may come after 1-2 minutes which finalizes the reservation, but in cases when system glitches the reservation can get stuck in "Tentative" stage forever.
+
+- Recurring reservations appear as tentative on the system. Not clear whether that is intended or whether this is due to a system glitch.
+
+- For each room, there is a group of administrators. For UW1-260M is determined by https://groups.uw.edu/group/uw_bothell_o365_rcal_uw1-260_admin These administrators can approve or delete requests, but they do not get any notification and often they may not even be aware that they are an administrator for a specific room (due to historical reasons)
+
+-  Resource calendars that don't fit the conference room policy https://www.uwb.edu/planning-administration/services/conference-rooms are low-priority for UWB IT, so while they will respond to specific requests, updating or close-monitoring of the system is not in possible.
+
+
+
 
 
 
