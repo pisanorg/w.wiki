@@ -9,7 +9,7 @@ Not all conference rooms, such as UW1-260M, are listed on the web page either du
 To reserve these rooms you can use Web based Outlook via https://outlook.office.com/calendar/view/week You may also be able to use Windows/Mac based Outlook, but the interface for these programs keep changing with different versions, so I prefer to use the web based version.
 
 1. Go to https://outlook.office.com/calendar/view/week
-2. Import Calendar > From directory  and search for the correct calendar. The search function is not the best, so you may have to experiment with partial matches to find and import the room calendar. Some common ones are:
+2. From left sidebar, choose "Import Calendar > From directory" and search for the correct calendar. The search function is not the best, so you may have to experiment with partial matches to find and import the room calendar. Some common ones are:
     - Conference Room UW1-260 UWB r_rm.uwb.0044@uw.edu (seats 8)
     - Conference Room UW1-370 UWB r_rm.uwb.0021@uw.edu (seats 18)
     - Conference Room UW1-361 UWB r_rm.uwb.0020@uw.edu (seats 30)
