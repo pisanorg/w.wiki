@@ -1,4 +1,4 @@
-Fri Nov 15 10:47:26 PST 2019
+Mon Nov 25 09:12:58 PST 2019
 total 336
 -rw-r--r--   1 pisan  1816340015    317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--   1 pisan  1816340015  10874 Sep 16 10:56 AWS.md
@@ -12,7 +12,7 @@ total 336
 -rw-r--r--   1 pisan  1816340015   3852 Nov 15 10:34 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  1816340015     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--   1 pisan  1816340015     29 Nov 15 10:47 all-files.txt
+-rw-r--r--   1 pisan  1816340015     29 Nov 25 09:12 all-files.txt
 -rw-r--r--   1 pisan  1816340015   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015    496 Sep 16 10:56 clang-tidy-template.md
 -rw-r--r--   1 pisan  1816340015   5355 Oct 11 11:17 clang-tidy-usage.md
@@ -20,7 +20,7 @@ total 336
 -rw-r--r--   1 pisan  1816340015   3347 Sep 21 11:25 creating-a-zipfile.md
 -rw-r--r--   1 pisan  1816340015  19454 Nov 15 10:34 css-linux-lab.md
 -rw-r--r--   1 pisan  1816340015    494 Sep 25 11:47 css382.md
--rw-r--r--   1 pisan  1816340015   2131 Oct 11 11:17 css385.md
+-rw-r--r--   1 pisan  1816340015   2133 Nov 25 09:12 css385.md
 drwxr-xr-x  12 pisan  1816340015    408 Oct 11 11:18 files
 -rw-r--r--   1 pisan  1816340015   3830 Sep 27 13:00 ide-tips.md
 -rw-r--r--   1 pisan  1816340015   4665 Nov 15 10:34 setting-up-your-development-environment.md
