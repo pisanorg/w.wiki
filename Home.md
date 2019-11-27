@@ -43,6 +43,7 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 - [GitHub](./github) - code repository, web pages, wiki and Travis CI integration...
 - Coding Online: [Repl.it](https://repl.it/repls), [codeanywhere](https://codeanywhere.com/)
 - [AWS](./aws) - setting up your own virtual machine
+- [VirtualBox for Guest Operating System](./VirtualBox-for-Guest-Operating-System) such as Ubuntu
 
 ### UWB Local Resources
 - [CSS Linux Lab](css-linux-lab) - connecting to UWB linux lab and unix help
