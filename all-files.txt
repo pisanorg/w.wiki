@@ -1,5 +1,5 @@
-Mon Nov 25 09:17:35 PST 2019
-total 336
+Wed Nov 27 13:58:44 PST 2019
+total 344
 -rw-r--r--   1 pisan  1816340015    317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--   1 pisan  1816340015  10874 Sep 16 10:56 AWS.md
 -rw-r--r--   1 pisan  1816340015  11335 Sep 16 10:56 Bag-of-Tricks-Arrays.md
@@ -10,9 +10,10 @@ total 336
 -rw-r--r--   1 pisan  1816340015   2579 Nov 15 10:34 Home.md
 -rw-r--r--   1 pisan  1816340015   6189 Sep 16 10:56 Python.md
 -rw-r--r--   1 pisan  1816340015   3852 Nov 15 10:34 UWB-Room-Reservation.md
+-rw-r--r--   1 pisan  1816340015   1651 Nov 27 13:58 VirtualBox-for-Guest-Operating-System.md
 -rw-r--r--   1 pisan  1816340015    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  1816340015     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--   1 pisan  1816340015     29 Nov 25 09:17 all-files.txt
+-rw-r--r--   1 pisan  1816340015     29 Nov 27 13:58 all-files.txt
 -rw-r--r--   1 pisan  1816340015   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015    496 Sep 16 10:56 clang-tidy-template.md
 -rw-r--r--   1 pisan  1816340015   5355 Oct 11 11:17 clang-tidy-usage.md
