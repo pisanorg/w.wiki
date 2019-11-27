@@ -22,3 +22,5 @@ You can run a "guest" operating system using Oracle VM Virtualbox
 10. When you are done "Power Off" the guest OS, using the top-right menu option.
 
 11. You might also have to play with the display settings in VirtualBox > Settings Display as well as under Ubuntu display.
+
+<img src="files/ubuntu-in-virtualbox.jpg" alt="Ubuntu Screenshot">
