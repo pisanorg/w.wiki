@@ -25,7 +25,7 @@ $ scl enable llvm-toolset-7.0 bash
 $ which clang++
 ```
 
-I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code in my `.bash_profile`
+I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code ***at the every end of*** my `.bash_profile`
 
 ```
 # switch to clang++ if necessary
