@@ -4,6 +4,9 @@ There are many flavors of Unix, below are some useful terms and commands to get 
 
 If working in CSS Lab, see [css-linux-lab](./css-linux-lab) instructions as well.
 
+Easy Start:
+- If you don't have easy access to a unix environment, try [https://repl.it/](https://repl.it/). Create a "new repl". In the editor window use CTRL-Shift-P under Windows or Command-Shift-P under Mac, to open to dialogue box. In the dialogue box, scroll down to "Open Shell" and select it. A quick and easy unix environment to play with!
+
 Additional Tutorials: 
 - [http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html](http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html),
 - [https://www.tutorialspoint.com/unix/index.htm](https://www.tutorialspoint.com/unix/index.htm),
