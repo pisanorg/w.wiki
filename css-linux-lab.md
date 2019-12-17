@@ -25,7 +25,21 @@ $ scl enable llvm-toolset-7.0 bash
 $ which clang++
 ```
 
-See [Using clang-tidy in CSS Linux Lab](clang-tidy) on how you can add a reminder to yourself by placing this command in your `.bash_profile` file, so you can easily remember to type it before you try to use `clang++`
+I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code in my `.bash_profile`
+
+```
+# switch to clang++ if necessary
+WHEREISCLANG=`which clang++ 2> /dev/null `
+MACHINENAME=`uname -n`
+
+[ -z "$WHEREISCLANG" ] && \
+    echo "switching to clang++: scl enable llvm-toolset-7.0 bash" && \
+    scl enable llvm-toolset-7.0 bash && echo "*****" && \
+    echo "Type exit a second time to logout out of $MACHINENAME" && \
+    echo "*****"
+```
+
+It is not pretty, but it works!
 
 ***
 
