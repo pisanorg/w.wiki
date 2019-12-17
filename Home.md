@@ -29,7 +29,7 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 - [Code::Blocks](http://www.codeblocks.org/)  - a free basic IDE for C++
 - [Eclipse](https://www.eclipse.org/downloads/) - multi-language IDE, [C/C++](https://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.cdt.doc.user%2Freference%2Fcdt_u_prop_build_settings_tool.htm) starters guide, and [tutorials](https://www.tutorialspoint.com/eclipse/)
 - [Visual Studio](https://visualstudio.microsoft.com/)
-- [Emacs](https://www.gnu.org/software/emacs/) - everything and the kitchen sink [My Emacs tips](./my-emacs-tips)
+- [Emacs](https://www.gnu.org/software/emacs/) - everything and the kitchen sink -- [my Emacs tips](./my-emacs-tips)
 - [Vim](https://www.vim.org/) - highly configurable text editor, but not for me
 
 ### Code Analysis
