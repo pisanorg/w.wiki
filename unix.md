@@ -8,9 +8,12 @@ Easy Start:
 - If you don't have easy access to a unix environment, try [https://repl.it/](https://repl.it/). Create a "new repl". In the editor window use CTRL-Shift-P under Windows or Command-Shift-P under Mac, to open to dialogue box. In the dialogue box, scroll down to "Open Shell" and select it. A quick and easy unix environment to play with!
 
 Additional Tutorials: 
+- [https://folk.uio.no/tiago/teaching/unix2018/unix-exercises/](https://folk.uio.no/tiago/teaching/unix2018/unix-exercises/),
+- [https://heim.ifi.uio.no/gisle/staging2/drupalprimer/unix/unix_ix.html](https://heim.ifi.uio.no/gisle/staging2/drupalprimer/unix/unix_ix.html),
 - [http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html](http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html),
 - [https://www.tutorialspoint.com/unix/index.htm](https://www.tutorialspoint.com/unix/index.htm),
 - [http://staff.washington.edu/waldrw/linux-101.htm](http://staff.washington.edu/waldrw/linux-101.htm)
+- [https://kcls.org/blogs/post/learning-paths-on-lynda-com/](https://kcls.org/blogs/post/learning-paths-on-lynda-com/) -- If you have a King County library card, you can access Lynda for free 
 
 **Operating Systems**: Windows, Mac OS, Unix (Sun Solaris, Gnu/Linux, MacOS X)
 
