@@ -1,7 +1,4 @@
-# A Simple Unix Tutorial
-
-
-Getting to know the machine you are on
+# 50-Step Unix
 
 1. Get the manual for 'ls'
 1. Search the manual page names and descriptions for anything containing 'git'
