@@ -7,7 +7,7 @@ If working in CSS Lab, see [css-linux-lab](./css-linux-lab) instructions as well
 Easy Start:
 - If you don't have easy access to a unix environment, try [https://repl.it/](https://repl.it/). Create a "new repl". In the editor window use CTRL-Shift-P under Windows or Command-Shift-P under Mac, to open to dialogue box. In the dialogue box, scroll down to "Open Shell" and select it. A quick and easy unix environment to play with!
 
-[A Simple Unix Tutorial](simple-tutorial)
+[50-step-unix](50-step-unix) - Learn unix by answering 50 questions
 
 Additional Tutorials: 
 - [https://folk.uio.no/tiago/teaching/unix2018/unix-exercises/](https://folk.uio.no/tiago/teaching/unix2018/unix-exercises/),
