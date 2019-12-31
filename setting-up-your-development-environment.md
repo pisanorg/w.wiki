@@ -13,7 +13,7 @@ MSYS2 is normally installed in `C:\msys64\` and only uses that directory, so you
 1. Right Click on `Start > System > Search` for View Advanced System Settings > Environment Variables, Add new user variable HOME with %USERPROFILE% - this will make Msys2 start in the windows directory (if you do this after installing Msys2, move files from C:\msys64\home\pisan to  C:\Users\pisan manually https://github.com/valtron/llvm-stuff/wiki/Set-up-Windows-dev-environment-with-MSYS2 
 
 ![environment variables](https://github.com/pisanorg/w/wiki/files/environment-variables.jpg)
-2. Install MSYS2 from https://www.msys2.org/ Follow the instructions on the page to make sure all the packages are updated.
+2. Install MSYS2 from https://www.msys2.org/ (the msys2-x86_64.exe version) Follow the instructions on the page to make sure all the packages are updated.
 
 3. Using the MSYS2 terminal, install g++ and related packages (~2GB to download so make sure you have a fast internet connection)
 ```
