@@ -58,3 +58,13 @@ Sample Question: Count the number of files that end with .h
 1. Display the time it takes to execute `sleep 1` in terms of total time elapsed and the time consumed by system overhead
 1. The full path for the executable for `ls` located
 1. (Not a unix command) Why is https://xkcd.com/149/ funny?
+
+If you need some extra help, try some of the commands below
+```
+CTRL-a CTRL-b CTRL-c CTRL-e CTRL-f
+apropos awk cat cd chmod cp dig du
+echo find git grep groups hostname
+kill ls man mkdir nslookup ps rm
+scp sleep ssh tar touch uname wc
+wget whoami zip 
+```
