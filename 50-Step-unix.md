@@ -64,7 +64,7 @@ If you need some extra help, try some of the commands below
 CTRL-a CTRL-b CTRL-c CTRL-e CTRL-f
 apropos awk cat cd chmod cp dig du
 echo find git grep groups hostname
-kill ls man mkdir nslookup ps rm
-scp sleep ssh tar touch uname wc
-wget whoami zip 
+kill less ls man mkdir more nslookup
+ps rm scp sleep ssh tar time touch
+uname wc wget which whoami zip 
 ```
