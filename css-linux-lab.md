@@ -16,9 +16,7 @@ A video demonstrating how to connect is available for [Mac](https://youtu.be/GXe
 
 ***
 
-CSS Linux Lab is moving **from one cloud to another** in Winter 2020. Follow the instructions below to connect to the old CSS Linux Lab with machines named `uw1-320-XX` where `XX` stands for a machine number `01-15`.
-
-To connect to the new CSS Linux Lab, with machines named `csslabX.uwb.edu` where `X` stands for machine number `1-12`, follow the instructions below with the new machine names. If you connect to `csslab1` (or any of its siblings) AND you want to use `clang++` and `clang-tidy`, after you log in, execute the following command to use the new toolset. You will have to execute this command **every time** you log in and want to use `clang++`
+To connect to the CSS Linux Lab, with machines named `csslabX.uwb.edu` where `X` stands for machine number `1-12`, follow the instructions below. If you connect to `csslab1` (or any of its siblings) AND you want to use `clang++` and `clang-tidy`, after you log in, execute the following command to use the new toolset. You will have to execute this command **every time** you log in and want to use `clang++`
 
 ```
 $ scl enable llvm-toolset-7.0 bash
@@ -42,6 +40,8 @@ MACHINENAME=`uname -n`
 It is not pretty, but it works!
 
 If you are into using aliases and bash scripts, here is another optional one
+to check the load on each CSS machine and to easily ssh into another one
+
 
 ```bash
 # NETID for CSS machines, set manually if necessary
@@ -75,42 +75,26 @@ Download and install Husky OnNet https://itconnect.uw.edu/connect/uw-networks/ab
 
 ### 2. Transfer your files
 
-UW provides [U Drive](https://itconnect.uw.edu/wares/online-storage/u-drive-central-file-storage-for-users/) with up to 50GB of storage space. You can access the U Drive multiple ways (see link above). When you log in to the CSS Linux Lab if all is working well, U Drive should appear as a directory (aka folder).
-
-#### 2a. Transfer your files
-
-Install a program to transfer your files and make sure you can connect to `uw1-320-lab.uwb.edu`. FTP (file transfer protocol) is one of the oldest protocols for the internet for transferring files. SFTP is the secure FTP protocol. The recommended programs are:
+Install a program to transfer your files and make sure you can connect to `csslab1.uwb.edu`. FTP (file transfer protocol) is one of the oldest protocols for the internet for transferring files. SFTP is the secure FTP protocol. The recommended programs are:
 
 - For Windows, MobaXterm allows shell access as well as an easy way to transfer files, download from https://mobaxterm.mobatek.net/
 - For Windows, to transfer files you can also use WinSCP https://winscp.net/eng/download.php
 - For Mac or Windows, FileZilla https://filezilla-project.org/
 - On Mac and Unix, you can also use the terminal to transfer your files
 ```
-$ scp -pr myprojectfolder netid@uw1-320-01.uwb.edu:
+$ scp -pr myprojectfolder netid@csslab1.uwb.edu:
 ```
 
 `-p` flag preserves file permissions, so files that are executable are still executable on the CSS Linux Lab after copying.
 
 `-r` flag makes it recursive, so everything in myprojectfolder will get copied.
 
-`netid@uw1-320-01.uwb.edu:` where `netid` has to be replaced by your actual UW netid is the destination. The final `:` (colon) is important. If you forget it, `scp` will just make a local copy of `myprojectfolder`. You could also indicate the exact folder destination, if you know the directory structure on the CSS Linux Lab machine, using:
+`netid@csslab1.uwb.edu:` where `netid` has to be replaced by your actual UW netid is the destination. The final `:` (colon) is important. If you forget it, `scp` will just make a local copy of `myprojectfolder`. You could also indicate the exact folder destination, if you know the directory structure on the CSS Linux Lab machine, using:
 ```
-$ scp -pr myprojectfolder netid@uw1-320-01.uwb.edu:courses/css343/ass1/
+$ scp -pr myprojectfolder netid@csslab1.uwb.edu:courses/css343/ass1/
 ```
 
 SFTP uses port 22 which you might have to specify on some programs.
-
-#### 2b. Transfer your files
-
-If you are on the UW wifi or if you have a fast internet connection with Husky OnNet (VPN) running, you can also mount [U drive](https://itconnect.uw.edu/wares/online-storage/u-drive-central-file-storage-for-users/). Mounting U drive lets you see U drive as if it was on your local computer. You can then drag files into any folder in U drive.
-
-- For Windows, in `File Explorer`, select `This PC` on the left hand side, and then on the Computer tab, select `Map Network Drive` to map `udrive.uw.edu` https://support.microsoft.com/en-us/help/4026635/windows-map-a-network-drive. If it does not work, see (Microsoft)[https://support.microsoft.com/en-us/help/323420/how-to-share-files-folders-over-a-network-for-workgroups-in-windows] web page on connecting to servers.
-
-- For Mac, in Finder, choose menu option `Go > Connect to Server` (shortcut Option-K) and enter `smb://udrive.uw.edu`. If all goes well, you should see U drive as Network folder in the Sidebar of Finder.
-
-- For Unix, you might have to search the internet. [Here](https://unix.stackexchange.com/questions/62677/best-way-to-mount-remote-folder) is an article to get you started.
-
-Mapping of files from U drive to your PC requires a secure connection and high-speed internet. May not work reliably from off-campus. Once files are mapped, you can move files around, but you cannot execute commands on the linux machine this way, so you will still need to use Terminal and ssh to compile your program and run your program on the server.
 
 ### 3. Compile your program
 
@@ -118,7 +102,7 @@ Before you can compile your program on the linux machine, you need a terminal wi
 
 - For Windows, MobaXterm allows shell access as well as an easy way to transfer files, download from https://mobaxterm.mobatek.net/
 - For Windows, PuTTY https://itconnect.uw.edu/wares/uware/putty-software/
-- For Mac, Terminal (located in /Applications/Utilities) and use `ssh uwid@uw1-320-lab.uwb.edu`
+- For Mac, Terminal (located in /Applications/Utilities) and use `ssh uwid@csslab1.uwb.edu`
 
 Putting all your programs into the same folder will quickly get messy, so follow the instructions below to create folders.
 
@@ -340,60 +324,3 @@ Several text based editors are available under Unix
 `vim`: Has code highlighting, but a bit harder to use https://vim.sourceforge.io/docs.php  
 `emacs`: Has everything, the kitchen sink and more (including M-x snake and M-x doctor) https://www.gnu.org/software/emacs/tour/  
 Editors for real programmers https://xkcd.com/378/
-
-If you have mapped `udrive` to your local computer, you can also edit the files directly under your PC/MAC editor while still compiling them on unix via PuTTY/Terminal
-
-## ssh connection error to CSS Linux Lab
-
-```
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@       WARNING: POSSIBLE DNS SPOOFING DETECTED!          @
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-The ECDSA host key for uw1-320-lab.uwb.edu has changed,
-and the key for the corresponding IP address 172.21.198.94
-is unknown. This could either mean that
-DNS SPOOFING is happening or the IP address for the host
-and its host key have changed at the same time.
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
-Someone could be eavesdropping on you right now (man-in-the-middle attack)!
-It is also possible that a host key has just been changed.
-The fingerprint for the ECDSA key sent by the remote host is
-SHA256:BWdXR3uAJrIagn9eIy9e71b2L2rXSl2ASbNoL1hiSx0.
-Please contact your system administrator.
-Add correct host key in /Users/isabelsantini/.ssh/known_hosts to get rid of this message.
-Offending ECDSA key in /Users/isabelsantini/.ssh/known_hosts:3
-ECDSA host key for uw1-320-lab.uwb.edu has changed and you have requested strict checking.
-Host key verification failed.
-```
-
-Why is this happening? uw1-320-lab is in fact a cluster of 15 machines uw1-320-01 to uw1-320-15. Each machine has its own security key. When you connect to uw1-320-lab, you get assigned to a random machine, anyone from 01 to 15. Most of the time you do not care about what machine you are connecting, so it is all good.
-
-Except, on Linux and Mac systems when you connect to a machine for the first time, it stores the secret key in ~/.ssh/known_hosts file. Next time you connect, it checks that the secret key is still the same. The first time you connected to uw1-320-lab, it might have been uw1-320-05, so the secret key for uw1-320-05 got stored as the key for uw1-320-lab. Next time you try to connect to uw1-320-lab, the DNS server connects you to uw1-320-09. Your computer says "WOW, SOMETHING IS WRONG. THIS IS NOT THE COMPUTER YOU ARE LOOKING FOR. WARNING: POSSIBLE DNS SPOOFING DETECTED!" because the security keys do not match.
-
-**How to fix it?:** 
-
-1. Add the following line to your ~/.ssh/config file. Create this file if necessary.
-```
-UserKnownHostsFile=/dev/null    
-```
-
-2. When connecting to the CSS Linux lab use this command instead
-```
-ssh -o UserKnownHostsFile=/dev/null myuwnetid@uw1-320-lab.uwb.edu
-// or maybe if you do not want to confirm it each time
-ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no  myuwnetid@uw1-320-lab.uwb.edu
-// can also create an alias in your ~/.bashrc file on your local computer as such
-alias uw1lab='ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no myuwnetid@uw1-320-10.uwb.edu'
-```
-2. Delete the line that has uw1-320-lab in your ~/.ssh/known_hosts (You can even delete the whole file, it will get regenerated by asking you if you really want to connect each time you connect to a new host). In the future, instead of connecting to uw1-320-lab, connect to uw1-320-XX where XX is your new favorite linux machine. You can change what XX is, but you should not connect to uw1-320-lab as the wrong key will get stored in ~/.ssh/known_hosts
-
-
-
-
-
-
-
-
