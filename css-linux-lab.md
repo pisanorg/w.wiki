@@ -27,7 +27,7 @@ $ which clang++
 
 I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code ***at the every end of*** my `.bash_profile`
 
-```
+```bash
 # switch to clang++ if necessary
 WHEREISCLANG=`which clang++ 2> /dev/null `
 MACHINENAME=`uname -n`
@@ -40,6 +40,30 @@ MACHINENAME=`uname -n`
 ```
 
 It is not pretty, but it works!
+
+If you are into using aliases and bash scripts, here is another optional one
+
+```bash
+# NETID for CSS machines, set manually if necessary
+NETID=`whoami`
+
+uptimecmd=""
+
+# To log into another CSS machine
+# $ uwbR1
+# $ uwbR8
+
+for i in {12..1}
+do
+    cmd="uwbR$i='ssh $NETID@csslab$i.uwb.edu'"
+    eval "alias $cmd"
+    uptimecmd="ssh $NETID@csslab$i.uwb.edu 'uname -n; uptime'; $uptimecmd"
+done
+
+# To get the uptime and the number of users on each CSS machine
+# $ uwbRuptime
+eval "alias uwbRuptime=\"$uptimecmd\""
+```
 
 ***
 
