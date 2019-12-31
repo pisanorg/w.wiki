@@ -6,7 +6,7 @@ Sample Question: List all files that end with cpp
 ```ls *.cpp```
 
 Sample Question: Count the number of files that end with .h  
-```ls *.h | wc -l```
+```ls -1 *.h | wc -l```
 
 1. Get the manual for `ls`
 1. Search the manual page names and descriptions for anything containing `git`
