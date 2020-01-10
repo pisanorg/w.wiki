@@ -46,8 +46,8 @@ Mac relies on Xcode for compilers or you can install g++ and gcc via brew
 1. Install Xcode -- we need it for the command line tools
 2. Start XCode and agree to Terms and Conditions
 3. Open terminal use: "xcode-select --install" This will install comman-line interface (CLI)
-4. Install homebrew if using 10.12 or lower (as of Jan 2020, valgrind may get updated)
-5. Open terminal use: ```brew install valgrind gcc make cmake emacs gdb wget python3```
+4. Install homebrew
+5. if using 10.12 or lower (as of Jan 2020, valgrind may get updated). You can Open terminal use: ```brew install valgrind gcc make cmake emacs gdb wget python3``` There is also tutorial on how to fix Valgrind on MacOS 10.13 and higher at [https://www.gungorbudak.com/blog/2018/04/28/how-to-install-valgrind-on-macos-high-sierra/](https://www.gungorbudak.com/blog/2018/04/28/how-to-install-valgrind-on-macos-high-sierra/)
 
 ## CLion
 
