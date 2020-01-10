@@ -23,7 +23,7 @@ $ scl enable llvm-toolset-7.0 bash
 $ which clang++
 ```
 
-I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code ***at the every end of*** my `.bash_profile`
+I finally got tired of typing the above command each time I logged into the CSS Linux Lab, so I put the following code ***at the every end of*** my `.bash_profile` The `.bash_profile` is executed for all login shells. It sets shell parameters.
 
 ```bash
 # switch to clang++ if necessary
@@ -40,7 +40,9 @@ MACHINENAME=`uname -n`
 It is not pretty, but it works!
 
 If you are into using aliases and bash scripts, here is another optional one
-to check the load on each CSS machine and to easily ssh into another one
+to check the load on each CSS machine and to easily ssh into another one. This one is placed in
+`.bashrc` The `.bashrc` is executed for interactive non-login shells. It sets up aliases. Execute `alias`
+to see the list of aliases.
 
 
 ```bash
