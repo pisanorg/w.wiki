@@ -47,7 +47,7 @@ Mac relies on Xcode for compilers or you can install g++ and gcc via brew
 2. Start XCode and agree to Terms and Conditions
 3. Open terminal use: "xcode-select --install" This will install comman-line interface (CLI)
 4. Install homebrew
-5. Open terminal use: brew install valgrind gcc make cmake emacs gdb wget python3
+5. Open terminal use: ```brew install valgrind gcc make cmake emacs gdb wget python3```
 
 ## CLion
 
