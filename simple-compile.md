@@ -112,7 +112,6 @@ if hash valgrind 2>/dev/null; then
     grep "definitely lost: 0 bytes in 0 blocks" myprogram-valgrind-output.txt
     # exit status of grep is 0 is no match found, 1 if match found
     LAST_COMMAND_RESULT=$?
-    echo "last command result was $LAST_COMMAND_RESULT"
     if [ $LAST_COMMAND_RESULT -eq 1 ]; then
         echo "---> grep from valgrind found memory leak, setting exitcode to 111"
         EXIT_VALUE=111
