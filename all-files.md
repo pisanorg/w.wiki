@@ -1,5 +1,5 @@
-<html><head>All Files</head><body>
-Thu Jan 16 09:46:29 PST 2020
+All Files
+Thu Jan 16 09:47:08 PST 2020
    - [https://github.com/pisanorg/w/wiki/50-Step-unix](50-Step-unix)
    - [https://github.com/pisanorg/w/wiki/AI-Advances-in-2019](AI-Advances-in-2019)
    - [https://github.com/pisanorg/w/wiki/AWS](AWS)
@@ -50,7 +50,7 @@ total 400
 -rw-r--r--   1 pisan  NETID\Domain Users    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  NETID\Domain Users     47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  NETID\Domain Users   6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  NETID\Domain Users   2364 Jan 16 09:46 all-files.md
+-rw-r--r--   1 pisan  NETID\Domain Users   2339 Jan 16 09:47 all-files.md
 -rw-r--r--   1 pisan  NETID\Domain Users    936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  NETID\Domain Users   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  NETID\Domain Users    496 Sep 16 10:56 clang-tidy-template.md
@@ -83,4 +83,4 @@ total 15864
 -rwxr-xr-x@ 1 pisan  NETID\Domain Users   120871 Sep 27 13:01 environment-variables.jpg
 -rw-r--r--  1 pisan  NETID\Domain Users     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  NETID\Domain Users   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
-Thu Jan 16 09:46:29 PST 2020
+Thu Jan 16 09:47:08 PST 2020
