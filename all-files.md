@@ -1,37 +1,37 @@
 <html><head>All Files</head><body>
-Thu Jan 16 09:44:33 PST 2020
-<p><A href="https://github.com/pisanorg/w/wiki/50-Step-unix">50-Step-unix</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/AI-Advances-in-2019">AI-Advances-in-2019</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/AWS">AWS</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/Bag-of-Tricks-Arrays">Bag-of-Tricks-Arrays</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/Bag-of-Tricks">Bag-of-Tricks</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/C--">C--</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/C">C</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/GitHub">GitHub</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/Home">Home</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/Python">Python</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/Running-X-Windows-Applications-Remotely">Running-X-Windows-Applications-Remotely</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/UWB-Room-Reservation">UWB-Room-Reservation</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/VirtualBox-for-Guest-Operating-System">VirtualBox-for-Guest-Operating-System</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/_Footer">_Footer</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/_Sidebar">_Sidebar</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/all-files">all-files</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/c-style-tips">c-style-tips</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/clang-tidy-template">clang-tidy-template</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/clang-tidy-usage">clang-tidy-usage</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/cpp-compilation-flags">cpp-compilation-flags</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/creating-a-zipfile">creating-a-zipfile</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/css-linux-lab">css-linux-lab</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/css382">css382</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/css385">css385</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/ide-tips">ide-tips</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/my-emacs-tips">my-emacs-tips</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/setting-up-your-development-environment">setting-up-your-development-environment</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/simple-compile">simple-compile</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/simplecompile.sh">simplecompile.sh</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/unix">unix</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/valgrind">valgrind</a></p>
-<p><A href="https://github.com/pisanorg/w/wiki/windows">windows</a></p>
+Thu Jan 16 09:46:29 PST 2020
+   - [https://github.com/pisanorg/w/wiki/50-Step-unix](50-Step-unix)
+   - [https://github.com/pisanorg/w/wiki/AI-Advances-in-2019](AI-Advances-in-2019)
+   - [https://github.com/pisanorg/w/wiki/AWS](AWS)
+   - [https://github.com/pisanorg/w/wiki/Bag-of-Tricks-Arrays](Bag-of-Tricks-Arrays)
+   - [https://github.com/pisanorg/w/wiki/Bag-of-Tricks](Bag-of-Tricks)
+   - [https://github.com/pisanorg/w/wiki/C--](C--)
+   - [https://github.com/pisanorg/w/wiki/C](C)
+   - [https://github.com/pisanorg/w/wiki/GitHub](GitHub)
+   - [https://github.com/pisanorg/w/wiki/Home](Home)
+   - [https://github.com/pisanorg/w/wiki/Python](Python)
+   - [https://github.com/pisanorg/w/wiki/Running-X-Windows-Applications-Remotely](Running-X-Windows-Applications-Remotely)
+   - [https://github.com/pisanorg/w/wiki/UWB-Room-Reservation](UWB-Room-Reservation)
+   - [https://github.com/pisanorg/w/wiki/VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
+   - [https://github.com/pisanorg/w/wiki/_Footer](_Footer)
+   - [https://github.com/pisanorg/w/wiki/_Sidebar](_Sidebar)
+   - [https://github.com/pisanorg/w/wiki/all-files](all-files)
+   - [https://github.com/pisanorg/w/wiki/c-style-tips](c-style-tips)
+   - [https://github.com/pisanorg/w/wiki/clang-tidy-template](clang-tidy-template)
+   - [https://github.com/pisanorg/w/wiki/clang-tidy-usage](clang-tidy-usage)
+   - [https://github.com/pisanorg/w/wiki/cpp-compilation-flags](cpp-compilation-flags)
+   - [https://github.com/pisanorg/w/wiki/creating-a-zipfile](creating-a-zipfile)
+   - [https://github.com/pisanorg/w/wiki/css-linux-lab](css-linux-lab)
+   - [https://github.com/pisanorg/w/wiki/css382](css382)
+   - [https://github.com/pisanorg/w/wiki/css385](css385)
+   - [https://github.com/pisanorg/w/wiki/ide-tips](ide-tips)
+   - [https://github.com/pisanorg/w/wiki/my-emacs-tips](my-emacs-tips)
+   - [https://github.com/pisanorg/w/wiki/setting-up-your-development-environment](setting-up-your-development-environment)
+   - [https://github.com/pisanorg/w/wiki/simple-compile](simple-compile)
+   - [https://github.com/pisanorg/w/wiki/simplecompile.sh](simplecompile.sh)
+   - [https://github.com/pisanorg/w/wiki/unix](unix)
+   - [https://github.com/pisanorg/w/wiki/valgrind](valgrind)
+   - [https://github.com/pisanorg/w/wiki/windows](windows)
 <pre>
 total 400
 -rw-r--r--   1 pisan  NETID\Domain Users   4208 Jan 16 09:26 50-Step-unix.md
@@ -50,7 +50,7 @@ total 400
 -rw-r--r--   1 pisan  NETID\Domain Users    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  NETID\Domain Users     47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  NETID\Domain Users   6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  NETID\Domain Users   2780 Jan 16 09:44 all-files.md
+-rw-r--r--   1 pisan  NETID\Domain Users   2364 Jan 16 09:46 all-files.md
 -rw-r--r--   1 pisan  NETID\Domain Users    936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  NETID\Domain Users   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  NETID\Domain Users    496 Sep 16 10:56 clang-tidy-template.md
@@ -83,8 +83,4 @@ total 15864
 -rwxr-xr-x@ 1 pisan  NETID\Domain Users   120871 Sep 27 13:01 environment-variables.jpg
 -rw-r--r--  1 pisan  NETID\Domain Users     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  NETID\Domain Users   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
-</pre>
-<pre>
-Thu Jan 16 09:44:33 PST 2020
-</pre>
-</body></html>
+Thu Jan 16 09:46:29 PST 2020
