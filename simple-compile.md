@@ -155,7 +155,7 @@ fi
 
 echo "==================================================================="
 echo "*** cleaning up, deleting myprogram"
-# rm -rf myprogram myprogram.dSYM core myprogram-valgrind-output.txt myprogram-clangstatic-output.txt .clang-format 2>/dev/null
+rm -rf myprogram myprogram.dSYM core myprogram-valgrind-output.txt myprogram-clangstatic-output.txt .clang-format 2>/dev/null
 
 echo "==================================================================="
 date
