@@ -1,37 +1,37 @@
 All Files
-Thu Jan 16 09:47:58 PST 2020
-   - [https://github.com/pisanorg/w/wiki/50-Step-unix](50-Step-unix)
-   - [https://github.com/pisanorg/w/wiki/AI-Advances-in-2019](AI-Advances-in-2019)
-   - [https://github.com/pisanorg/w/wiki/AWS](AWS)
-   - [https://github.com/pisanorg/w/wiki/Bag-of-Tricks-Arrays](Bag-of-Tricks-Arrays)
-   - [https://github.com/pisanorg/w/wiki/Bag-of-Tricks](Bag-of-Tricks)
-   - [https://github.com/pisanorg/w/wiki/C--](C--)
-   - [https://github.com/pisanorg/w/wiki/C](C)
-   - [https://github.com/pisanorg/w/wiki/GitHub](GitHub)
-   - [https://github.com/pisanorg/w/wiki/Home](Home)
-   - [https://github.com/pisanorg/w/wiki/Python](Python)
-   - [https://github.com/pisanorg/w/wiki/Running-X-Windows-Applications-Remotely](Running-X-Windows-Applications-Remotely)
-   - [https://github.com/pisanorg/w/wiki/UWB-Room-Reservation](UWB-Room-Reservation)
-   - [https://github.com/pisanorg/w/wiki/VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
-   - [https://github.com/pisanorg/w/wiki/_Footer](_Footer)
-   - [https://github.com/pisanorg/w/wiki/_Sidebar](_Sidebar)
-   - [https://github.com/pisanorg/w/wiki/all-files](all-files)
-   - [https://github.com/pisanorg/w/wiki/c-style-tips](c-style-tips)
-   - [https://github.com/pisanorg/w/wiki/clang-tidy-template](clang-tidy-template)
-   - [https://github.com/pisanorg/w/wiki/clang-tidy-usage](clang-tidy-usage)
-   - [https://github.com/pisanorg/w/wiki/cpp-compilation-flags](cpp-compilation-flags)
-   - [https://github.com/pisanorg/w/wiki/creating-a-zipfile](creating-a-zipfile)
-   - [https://github.com/pisanorg/w/wiki/css-linux-lab](css-linux-lab)
-   - [https://github.com/pisanorg/w/wiki/css382](css382)
-   - [https://github.com/pisanorg/w/wiki/css385](css385)
-   - [https://github.com/pisanorg/w/wiki/ide-tips](ide-tips)
-   - [https://github.com/pisanorg/w/wiki/my-emacs-tips](my-emacs-tips)
-   - [https://github.com/pisanorg/w/wiki/setting-up-your-development-environment](setting-up-your-development-environment)
-   - [https://github.com/pisanorg/w/wiki/simple-compile](simple-compile)
-   - [https://github.com/pisanorg/w/wiki/simplecompile.sh](simplecompile.sh)
-   - [https://github.com/pisanorg/w/wiki/unix](unix)
-   - [https://github.com/pisanorg/w/wiki/valgrind](valgrind)
-   - [https://github.com/pisanorg/w/wiki/windows](windows)
+Thu Jan 16 09:48:29 PST 2020
+   - [50-Step-unix](50-Step-unix)
+   - [AI-Advances-in-2019](AI-Advances-in-2019)
+   - [AWS](AWS)
+   - [Bag-of-Tricks-Arrays](Bag-of-Tricks-Arrays)
+   - [Bag-of-Tricks](Bag-of-Tricks)
+   - [C--](C--)
+   - [C](C)
+   - [GitHub](GitHub)
+   - [Home](Home)
+   - [Python](Python)
+   - [Running-X-Windows-Applications-Remotely](Running-X-Windows-Applications-Remotely)
+   - [UWB-Room-Reservation](UWB-Room-Reservation)
+   - [VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
+   - [_Footer](_Footer)
+   - [_Sidebar](_Sidebar)
+   - [all-files](all-files)
+   - [c-style-tips](c-style-tips)
+   - [clang-tidy-template](clang-tidy-template)
+   - [clang-tidy-usage](clang-tidy-usage)
+   - [cpp-compilation-flags](cpp-compilation-flags)
+   - [creating-a-zipfile](creating-a-zipfile)
+   - [css-linux-lab](css-linux-lab)
+   - [css382](css382)
+   - [css385](css385)
+   - [ide-tips](ide-tips)
+   - [my-emacs-tips](my-emacs-tips)
+   - [setting-up-your-development-environment](setting-up-your-development-environment)
+   - [simple-compile](simple-compile)
+   - [simplecompile.sh](simplecompile.sh)
+   - [unix](unix)
+   - [valgrind](valgrind)
+   - [windows](windows)
 
 total 400
 -rw-r--r--   1 pisan  NETID\Domain Users   4208 Jan 16 09:26 50-Step-unix.md
@@ -50,7 +50,7 @@ total 400
 -rw-r--r--   1 pisan  NETID\Domain Users    481 Sep 25 12:18 _Footer.md
 -rw-r--r--   1 pisan  NETID\Domain Users     47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  NETID\Domain Users   6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  NETID\Domain Users   2334 Jan 16 09:47 all-files.md
+-rw-r--r--   1 pisan  NETID\Domain Users   1214 Jan 16 09:48 all-files.md
 -rw-r--r--   1 pisan  NETID\Domain Users    936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  NETID\Domain Users   7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  NETID\Domain Users    496 Sep 16 10:56 clang-tidy-template.md
@@ -83,4 +83,4 @@ total 15864
 -rwxr-xr-x@ 1 pisan  NETID\Domain Users   120871 Sep 27 13:01 environment-variables.jpg
 -rw-r--r--  1 pisan  NETID\Domain Users     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  NETID\Domain Users   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
-Thu Jan 16 09:47:58 PST 2020
+Thu Jan 16 09:48:29 PST 2020
