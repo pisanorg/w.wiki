@@ -3,6 +3,9 @@ Most of the time you login to a linux machine via `ssh` and use text based conso
 but linux machines also have a graphical interface, X Windows, that you can use for graphical applications
 such a Chrome, Acrobat, xterm, Gimp, etc.
 
+Running graphical applications remotely requires fast network connection. Most application will likely be laggy; certainly much less responsive then if you were actually sitting in front of the computer, so only use
+graphical applications when you really need to.
+
 ## Option 1: In front of a linux machine
 
 If you have installed linux on your own computer or are directly sitting in front of a linux machine, you automatically have access to the graphical interface. You don't have to do anything special.
