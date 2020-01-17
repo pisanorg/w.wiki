@@ -47,7 +47,7 @@ IDEs improve your programming. Learn your IDE's shortcuts, especially the one ab
 
 ### UWB Local Resources
 - [CSS Linux Lab](css-linux-lab) - connecting to UWB linux lab and unix help
-- [Running X Windows Applications Remotely](Running-X-Windows-Applications-Remotely) - if you need
+- [Running X Windows Applications Remotely](http://depts.washington.edu/cssuwb/wiki/x11_forwarding) - if you need
 to run graphical applications on CSS Linux Lab
 - [Using clang-tidy](clang-tidy-usage) in CSS Linux Lab
 - [Creating a zip file](creating-a-zipfile) - to submit to Canvas
