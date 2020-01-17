@@ -119,7 +119,7 @@ if hash valgrind 2>/dev/null; then
     # exit status of grep is 0 is no match found, 1 if match found
     LAST_COMMAND_RESULT=$?
     if [ $LAST_COMMAND_RESULT -eq 1 ]; then
-      echo "---> grep from valgrind did not find expected string: $$NOLEAKMSG"
+      echo "---> grep from valgrind did not find expected string: $NOLEAKMSG"
       echo "---> might have memory leak, seeting exitcode to 111"
       EXIT_VALUE=111
     fi
