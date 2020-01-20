@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 12:12:38 PST 2020
+Mon Jan 20 12:12:46 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -121,4 +121,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 12:12:38 PST 2020
+Mon Jan 20 12:12:46 PST 2020
