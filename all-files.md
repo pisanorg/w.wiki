@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 11:28:42 PST 2020
+Mon Jan 20 11:30:08 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -33,46 +33,46 @@ Mon Jan 20 11:28:42 PST 2020
    - [windows](windows)
 
 ```
-total 392
--rw-r--r--   1 pisan  1816340015   4208 Jan 16 09:26 50-Step-unix.md
--rw-r--r--   1 pisan  1816340015    317 Oct 11 11:17 AI-Advances-in-2019.md
--rw-r--r--   1 pisan  1816340015  10874 Sep 16 10:56 AWS.md
--rw-r--r--   1 pisan  1816340015  11335 Sep 16 10:56 Bag-of-Tricks-Arrays.md
--rw-r--r--   1 pisan  1816340015   1081 Sep 16 10:56 Bag-of-Tricks.md
--rw-r--r--   1 pisan  1816340015     71 Sep 16 10:56 C--.md
--rw-r--r--   1 pisan  1816340015   2264 Jan 20 11:27 C.md
--rw-r--r--   1 pisan  1816340015    754 Oct 11 11:17 GitHub.md
--rw-r--r--   1 pisan  1816340015   2874 Jan 20 11:27 Home.md
--rw-r--r--   1 pisan  1816340015   2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
--rw-r--r--   1 pisan  1816340015   6189 Sep 16 10:56 Python.md
--rw-r--r--   1 pisan  1816340015   3852 Nov 15 10:34 UWB-Room-Reservation.md
--rw-r--r--   1 pisan  1816340015   1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
--rw-r--r--   1 pisan  1816340015    427 Jan 20 11:27 _Footer.md
--rw-r--r--   1 pisan  1816340015     47 Sep 16 10:56 _Sidebar.md
--rw-r--r--   1 pisan  1816340015   6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015   1206 Jan 20 11:28 all-files.md
--rw-r--r--   1 pisan  1816340015    936 Jan 16 09:35 all-files.txt
--rw-r--r--   1 pisan  1816340015   7305 Sep 27 13:00 c-style-tips.md
--rw-r--r--   1 pisan  1816340015    496 Sep 16 10:56 clang-tidy-template.md
--rw-r--r--   1 pisan  1816340015   5355 Oct 11 11:17 clang-tidy-usage.md
--rw-r--r--   1 pisan  1816340015   1720 Sep 16 10:56 cpp-compilation-flags.md
--rw-r--r--   1 pisan  1816340015   3347 Sep 21 11:25 creating-a-zipfile.md
--rw-r--r--   1 pisan  1816340015  14987 Jan 16 09:26 css-linux-lab.md
--rw-r--r--   1 pisan  1816340015    700 Jan 16 09:26 css382.md
--rw-r--r--   1 pisan  1816340015   2133 Nov 25 09:12 css385.md
-drwxr-xr-x  14 pisan  1816340015    476 Jan 20 11:28 files
--rw-r--r--   1 pisan  1816340015   3830 Sep 27 13:00 ide-tips.md
--rw-r--r--   1 pisan  1816340015    710 Dec 23 10:58 my-emacs-tips.md
--rw-r--r--   1 pisan  1816340015   5036 Jan 16 09:26 setting-up-your-development-environment.md
--rw-r--r--   1 pisan  1816340015   6109 Jan 20 11:27 simple-compile.md
--rw-r--r--   1 pisan  1816340015   5996 Dec 23 10:58 unix.md
--rw-r--r--   1 pisan  1816340015   5487 Sep 21 11:25 valgrind.md
--rw-r--r--   1 pisan  1816340015    296 Sep 25 12:18 windows.md
+total 904
+-rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
+-rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
+-rw-r--r--+  1 pisan  1816340015  259667 Jan 20 11:26 AUT2017.html
+-rw-r--r--   1 pisan  1816340015   10874 Sep 16 10:56 AWS.md
+-rw-r--r--   1 pisan  1816340015   11335 Sep 16 10:56 Bag-of-Tricks-Arrays.md
+-rw-r--r--   1 pisan  1816340015    1081 Sep 16 10:56 Bag-of-Tricks.md
+-rw-r--r--   1 pisan  1816340015      71 Sep 16 10:56 C--.md
+-rw-r--r--   1 pisan  1816340015    2264 Jan 20 11:27 C.md
+-rw-r--r--   1 pisan  1816340015     754 Oct 11 11:17 GitHub.md
+-rw-r--r--   1 pisan  1816340015    2874 Jan 20 11:27 Home.md
+-rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
+-rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
+-rw-r--r--   1 pisan  1816340015    3852 Nov 15 10:34 UWB-Room-Reservation.md
+-rw-r--r--   1 pisan  1816340015    1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
+-rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
+-rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
+-rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
+-rw-r--r--   1 pisan  1816340015    1206 Jan 20 11:30 all-files.md
+-rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
+-rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
+-rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
+-rw-r--r--   1 pisan  1816340015    5355 Oct 11 11:17 clang-tidy-usage.md
+-rw-r--r--   1 pisan  1816340015    1720 Sep 16 10:56 cpp-compilation-flags.md
+-rw-r--r--   1 pisan  1816340015    3347 Sep 21 11:25 creating-a-zipfile.md
+-rw-r--r--   1 pisan  1816340015   14987 Jan 16 09:26 css-linux-lab.md
+-rw-r--r--   1 pisan  1816340015     700 Jan 16 09:26 css382.md
+-rw-r--r--   1 pisan  1816340015    2133 Nov 25 09:12 css385.md
+drwxr-xr-x  13 pisan  1816340015     442 Jan 20 11:30 files
+-rw-r--r--   1 pisan  1816340015    3830 Sep 27 13:00 ide-tips.md
+-rw-r--r--   1 pisan  1816340015     710 Dec 23 10:58 my-emacs-tips.md
+-rw-r--r--   1 pisan  1816340015    5036 Jan 16 09:26 setting-up-your-development-environment.md
+-rw-r--r--   1 pisan  1816340015    6109 Jan 20 11:27 simple-compile.md
+-rw-r--r--   1 pisan  1816340015    5996 Dec 23 10:58 unix.md
+-rw-r--r--   1 pisan  1816340015    5487 Sep 21 11:25 valgrind.md
+-rw-r--r--   1 pisan  1816340015     296 Sep 25 12:18 windows.md
 
 ./files:
-total 16376
+total 15864
 -rw-r--r--@ 1 pisan  1816340015   190865 Nov 25 09:17 382-Intro-to-AI-Draft-Syllabus.pdf
--rw-r--r--+ 1 pisan  1816340015   259667 Jan 20 11:26 AUT2017.html
 -rw-r--r--@ 1 pisan  1816340015  2750710 Sep 16 11:02 Carrano_Apndx-A_Data_Abstraction_and_Problem_Solving.pdf
 -rw-r--r--@ 1 pisan  1816340015   367179 Sep 16 10:47 Carrano_ToC_Data_Abstraction_Problem_Solving_with_C++.pdf
 -rw-------  1 pisan  1816340015  1006829 Nov 29  2018 McDowell_ch11_Advanced Topics.pdf
@@ -84,4 +84,4 @@ total 16376
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:28:42 PST 2020
+Mon Jan 20 11:30:08 PST 2020
