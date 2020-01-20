@@ -1,8 +1,9 @@
 All Files
-Mon Jan 20 11:33:28 PST 2020
+Mon Jan 20 11:38:35 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
+   - [Autumn-2017](Autumn-2017)
    - [Bag-of-Tricks-Arrays](Bag-of-Tricks-Arrays)
    - [Bag-of-Tricks](Bag-of-Tricks)
    - [C--](C--)
@@ -11,6 +12,7 @@ Mon Jan 20 11:33:28 PST 2020
    - [Home](Home)
    - [OLD---DELETE---Running-X-Windows-Applications-Remotely](OLD---DELETE---Running-X-Windows-Applications-Remotely)
    - [Python](Python)
+   - [Schedule-2017](Schedule-2017)
    - [UWB-Room-Reservation](UWB-Room-Reservation)
    - [VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
    - [_Footer](_Footer)
@@ -35,11 +37,12 @@ Mon Jan 20 11:33:28 PST 2020
    - [all-files](all-files)
 
 ```
-total 904
+total 920
 -rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
 -rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--+  1 pisan  1816340015  259667 Jan 20 11:26 AUT2017.html
 -rw-r--r--   1 pisan  1816340015   10874 Sep 16 10:56 AWS.md
+-rw-r--r--   1 pisan  1816340015      13 Jan 20 11:38 Autumn-2017.md
 -rw-r--r--   1 pisan  1816340015   11335 Sep 16 10:56 Bag-of-Tricks-Arrays.md
 -rw-r--r--   1 pisan  1816340015    1081 Sep 16 10:56 Bag-of-Tricks.md
 -rw-r--r--   1 pisan  1816340015      71 Sep 16 10:56 C--.md
@@ -48,12 +51,13 @@ total 904
 -rw-r--r--   1 pisan  1816340015    2874 Jan 20 11:27 Home.md
 -rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
 -rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
+-rw-r--r--   1 pisan  1816340015      13 Jan 20 11:38 Schedule-2017.md
 -rw-r--r--   1 pisan  1816340015    3852 Nov 15 10:34 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1258 Jan 20 11:33 all-files.md
+-rw-r--r--   1 pisan  1816340015    1326 Jan 20 11:38 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -86,4 +90,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:33:28 PST 2020
+Mon Jan 20 11:38:35 PST 2020
