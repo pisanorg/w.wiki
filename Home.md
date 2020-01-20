@@ -52,6 +52,7 @@ to run graphical applications on CSS Linux Lab
 - [Using clang-tidy](clang-tidy-usage) in CSS Linux Lab
 - [Creating a zip file](creating-a-zipfile) - to submit to Canvas
 - [UWB Room Reservation](UWB-Room-Reservation) system
+- [UWB Historical Schedules](uwb-historical-schedules)
 
 ## Courses
 Resources specific to different courses.
