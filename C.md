@@ -33,4 +33,5 @@ Code is read (and debugged) much more than it is written, so we need to establis
 
 ## Links to organize
 - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
+- [Turing Machine Simulator](https://pypi.org/project/alan/)
 
