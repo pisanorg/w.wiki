@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 11:30:37 PST 2020
+Mon Jan 20 11:32:34 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -51,7 +51,7 @@ total 904
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1206 Jan 20 11:30 all-files.md
+-rw-r--r--   1 pisan  1816340015    1206 Jan 20 11:32 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -84,4 +84,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:30:37 PST 2020
+Mon Jan 20 11:32:35 PST 2020
