@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 11:51:09 PST 2020
+Mon Jan 20 11:51:38 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -12,6 +12,7 @@ Mon Jan 20 11:51:09 PST 2020
    - [Home](Home)
    - [OLD---DELETE---Running-X-Windows-Applications-Remotely](OLD---DELETE---Running-X-Windows-Applications-Remotely)
    - [Python](Python)
+   - [Schedule-WIN2017](Schedule-WIN2017)
    - [UWB-Room-Reservation](UWB-Room-Reservation)
    - [VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
    - [_Footer](_Footer)
@@ -38,7 +39,7 @@ Mon Jan 20 11:51:09 PST 2020
    - [all-files](all-files)
 
 ```
-total 928
+total 1448
 -rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
 -rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--   1 pisan  1816340015   10874 Sep 16 10:56 AWS.md
@@ -51,12 +52,13 @@ total 928
 -rw-r--r--   1 pisan  1816340015    2929 Jan 20 11:44 Home.md
 -rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
 -rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
+-rw-r--r--+  1 pisan  1816340015  265560 Jan 20 11:41 Schedule-WIN2017.md
 -rw-r--r--   1 pisan  1816340015    3852 Nov 15 10:34 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1402 Jan 20 11:51 all-files.md
+-rw-r--r--   1 pisan  1816340015    1444 Jan 20 11:51 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -92,4 +94,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:51:09 PST 2020
+Mon Jan 20 11:51:38 PST 2020
