@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 11:55:27 PST 2020
+Mon Jan 20 12:12:38 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -13,7 +13,6 @@ Mon Jan 20 11:55:27 PST 2020
    - [OLD---DELETE---Running-X-Windows-Applications-Remotely](OLD---DELETE---Running-X-Windows-Applications-Remotely)
    - [Python](Python)
    - [Schedule-WIN2017](Schedule-WIN2017)
-   - [Schedule-WIN2018](Schedule-WIN2018)
    - [UWB-Room-Reservation](UWB-Room-Reservation)
    - [VirtualBox-for-Guest-Operating-System](VirtualBox-for-Guest-Operating-System)
    - [_Footer](_Footer)
@@ -31,16 +30,29 @@ Mon Jan 20 11:55:27 PST 2020
    - [my-emacs-tips](my-emacs-tips)
    - [schedule-2017](schedule-2017)
    - [schedule-AUT2017](schedule-AUT2017)
+   - [schedule-AUT2018](schedule-AUT2018)
+   - [schedule-AUT2019](schedule-AUT2019)
+   - [schedule-AUT2020](schedule-AUT2020)
+   - [schedule-SPR2017](schedule-SPR2017)
+   - [schedule-SPR2018](schedule-SPR2018)
+   - [schedule-SPR2019](schedule-SPR2019)
+   - [schedule-SPR2020](schedule-SPR2020)
+   - [schedule-SUM2017](schedule-SUM2017)
+   - [schedule-SUM2018](schedule-SUM2018)
+   - [schedule-SUM2019](schedule-SUM2019)
+   - [schedule-SUM2020](schedule-SUM2020)
+   - [schedule-WIN2018](schedule-WIN2018)
+   - [schedule-WIN2019](schedule-WIN2019)
+   - [schedule-WIN2020](schedule-WIN2020)
    - [setting-up-your-development-environment](setting-up-your-development-environment)
    - [simple-compile](simple-compile)
    - [unix](unix)
    - [uwb-historical-schedules](uwb-historical-schedules)
    - [valgrind](valgrind)
    - [windows](windows)
-   - [all-files](all-files)
 
 ```
-total 944
+total 8112
 -rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
 -rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--   1 pisan  1816340015   10874 Sep 16 10:56 AWS.md
@@ -54,13 +66,12 @@ total 944
 -rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
 -rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
 -rw-r--r--   1 pisan  1816340015      80 Jan 20 11:54 Schedule-WIN2017.md
--rw-r--r--   1 pisan  1816340015      90 Jan 20 11:55 Schedule-WIN2018.md
 -rw-r--r--   1 pisan  1816340015    3852 Nov 15 10:34 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1486 Jan 20 11:55 all-files.md
+-rw-r--r--   1 pisan  1816340015    2004 Jan 20 12:12 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -74,11 +85,25 @@ drwxr-xr-x  14 pisan  1816340015     476 Jan 20 11:30 files
 -rw-r--r--   1 pisan  1816340015    3830 Sep 27 13:00 ide-tips.md
 -rw-r--r--   1 pisan  1816340015     710 Dec 23 10:58 my-emacs-tips.md
 -rw-r--r--   1 pisan  1816340015  259667 Jan 20 11:48 schedule-2017.md
--rw-r--r--   1 pisan  1816340015      17 Jan 20 11:50 schedule-AUT2017.md
+-rw-r--r--+  1 pisan  1816340015  259667 Jan 20 12:06 schedule-AUT2017.md
+-rw-r--r--+  1 pisan  1816340015  281117 Jan 20 11:41 schedule-AUT2018.md
+-rw-r--r--+  1 pisan  1816340015  298695 Jan 20 11:41 schedule-AUT2019.md
+-rw-r--r--+  1 pisan  1816340015  138832 Jan 20 11:42 schedule-AUT2020.md
+-rw-r--r--+  1 pisan  1816340015  252794 Jan 20 11:41 schedule-SPR2017.md
+-rw-r--r--+  1 pisan  1816340015  258913 Jan 20 11:41 schedule-SPR2018.md
+-rw-r--r--+  1 pisan  1816340015  289314 Jan 20 11:42 schedule-SPR2019.md
+-rw-r--r--+  1 pisan  1816340015  250242 Jan 20 11:42 schedule-SPR2020.md
+-rw-r--r--+  1 pisan  1816340015  187764 Jan 20 11:41 schedule-SUM2017.md
+-rw-r--r--+  1 pisan  1816340015  197662 Jan 20 11:41 schedule-SUM2018.md
+-rw-r--r--+  1 pisan  1816340015  209158 Jan 20 11:42 schedule-SUM2019.md
+-rw-r--r--+  1 pisan  1816340015  138832 Jan 20 11:42 schedule-SUM2020.md
+-rw-r--r--+  1 pisan  1816340015  279242 Jan 20 11:41 schedule-WIN2018.md
+-rw-r--r--+  1 pisan  1816340015  300658 Jan 20 11:41 schedule-WIN2019.md
+-rw-r--r--+  1 pisan  1816340015  306546 Jan 20 11:42 schedule-WIN2020.md
 -rw-r--r--   1 pisan  1816340015    5036 Jan 16 09:26 setting-up-your-development-environment.md
 -rw-r--r--   1 pisan  1816340015    6109 Jan 20 11:27 simple-compile.md
 -rw-r--r--   1 pisan  1816340015    5996 Dec 23 10:58 unix.md
--rw-r--r--   1 pisan  1816340015      31 Jan 20 11:44 uwb-historical-schedules.md
+-rw-r--r--   1 pisan  1816340015     623 Jan 20 12:12 uwb-historical-schedules.md
 -rw-r--r--   1 pisan  1816340015    5487 Sep 21 11:25 valgrind.md
 -rw-r--r--   1 pisan  1816340015     296 Sep 25 12:18 windows.md
 
@@ -96,4 +121,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:55:27 PST 2020
+Mon Jan 20 12:12:38 PST 2020
