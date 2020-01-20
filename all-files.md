@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 11:38:35 PST 2020
+Mon Jan 20 11:44:26 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -28,16 +28,18 @@ Mon Jan 20 11:38:35 PST 2020
    - [css385](css385)
    - [ide-tips](ide-tips)
    - [my-emacs-tips](my-emacs-tips)
+   - [schedule-AUT2017](schedule-AUT2017)
    - [setting-up-your-development-environment](setting-up-your-development-environment)
    - [simple-compile](simple-compile)
    - [unix](unix)
+   - [uwb-historical-schedules](uwb-historical-schedules)
    - [valgrind](valgrind)
    - [windows](windows)
    - [AUT2017](AUT2017)
    - [all-files](all-files)
 
 ```
-total 920
+total 1440
 -rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
 -rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--+  1 pisan  1816340015  259667 Jan 20 11:26 AUT2017.html
@@ -48,7 +50,7 @@ total 920
 -rw-r--r--   1 pisan  1816340015      71 Sep 16 10:56 C--.md
 -rw-r--r--   1 pisan  1816340015    2264 Jan 20 11:27 C.md
 -rw-r--r--   1 pisan  1816340015     754 Oct 11 11:17 GitHub.md
--rw-r--r--   1 pisan  1816340015    2874 Jan 20 11:27 Home.md
+-rw-r--r--   1 pisan  1816340015    2929 Jan 20 11:44 Home.md
 -rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
 -rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
 -rw-r--r--   1 pisan  1816340015      13 Jan 20 11:38 Schedule-2017.md
@@ -57,7 +59,7 @@ total 920
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1326 Jan 20 11:38 all-files.md
+-rw-r--r--   1 pisan  1816340015    1426 Jan 20 11:44 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -70,9 +72,11 @@ total 920
 drwxr-xr-x  14 pisan  1816340015     476 Jan 20 11:30 files
 -rw-r--r--   1 pisan  1816340015    3830 Sep 27 13:00 ide-tips.md
 -rw-r--r--   1 pisan  1816340015     710 Dec 23 10:58 my-emacs-tips.md
+-rw-r--r--+  1 pisan  1816340015  259667 Jan 20 11:41 schedule-AUT2017.md
 -rw-r--r--   1 pisan  1816340015    5036 Jan 16 09:26 setting-up-your-development-environment.md
 -rw-r--r--   1 pisan  1816340015    6109 Jan 20 11:27 simple-compile.md
 -rw-r--r--   1 pisan  1816340015    5996 Dec 23 10:58 unix.md
+-rw-r--r--   1 pisan  1816340015      31 Jan 20 11:44 uwb-historical-schedules.md
 -rw-r--r--   1 pisan  1816340015    5487 Sep 21 11:25 valgrind.md
 -rw-r--r--   1 pisan  1816340015     296 Sep 25 12:18 windows.md
 
@@ -90,4 +94,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 11:38:35 PST 2020
+Mon Jan 20 11:44:26 PST 2020
