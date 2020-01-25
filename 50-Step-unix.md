@@ -31,7 +31,7 @@ Sample Question: Count the number of files that end with .h
 1. What shell are you using
 1. Create an empty file named `funny`
 1. Print a long listing of the file `funny`, so you can see its permissions
-1. Make `funny` to be read-write-executable by you and no-one else
+1. Make `funny` to be read-write-executable by you, read-executable by group and readable by everybody
 1. Add the command `ls -al /` as the first line of `funny` (without using an editor)
 1. Execute `funny`
 1. Add the command `sleep 10` as the second line of `funny` (without using an editor)
