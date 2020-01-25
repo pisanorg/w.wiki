@@ -23,7 +23,7 @@ Sample Question: Count the number of files that end with .h
 1. The process that is using the least amount of CPU
 1. The list of processes without the header line (start from 2nd line)
 1. Keyboard input to stop running the command `python -c 'while True: 1*1'`
-1. Run `python -c 'while True: 1*1'` in the background. Find all running processes that have the work python in them
+1. Run `python -c 'while True: 1*1'` in the background. Find all running processes that have the word python in them
 1. Find all running processes that have the word python AND while in them
 1. Find and terminate the process that has the word python AND while in it
 1. Your username
