@@ -36,7 +36,7 @@ Sample Question: Count the number of files that end with .h
 1. Execute `funny`
 1. Add the command `sleep 10` as the second line of `funny` (without using an editor)
 1. Copy `funny` to `not-so-funny` AND preserve its permissions
-1. Make `not-so-funny` to be readable by everybody, bot not writable or executable by anybody
+1. Make `not-so-funny` to be executable by everybody, but not readable or writeable by everybody (user and group permissions should stay the same)
 1. Delete not-so-funny without getting a confirmation prompt
 1. Use scp to copy funny to `/tmp` in `csslab9.uwb.edu machine` with the new name `funny-XXX` where XXX is your username
 1. List all files in `/tmp` in csslab9.uwb.edu, use ssh but do not login to csslab9
