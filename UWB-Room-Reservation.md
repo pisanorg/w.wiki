@@ -1,6 +1,7 @@
 
 Moved to
 
-https://depts.washington.edu/cssuwb/uwb_booking_rooms
+http://depts.washington.edu/cssuwb/wiki/uwb_booking_rooms
+
 
 
