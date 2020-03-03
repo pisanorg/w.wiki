@@ -1,5 +1,5 @@
 All Files
-Mon Mar  2 16:48:27 PST 2020
+Mon Mar  2 16:49:20 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -68,7 +68,7 @@ total 7592
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1926 Mar  2 16:48 all-files.md
+-rw-r--r--   1 pisan  1816340015    1926 Mar  2 16:49 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -78,7 +78,7 @@ total 7592
 -rw-r--r--   1 pisan  1816340015   14987 Jan 16 09:26 css-linux-lab.md
 -rw-r--r--   1 pisan  1816340015     700 Jan 16 09:26 css382.md
 -rw-r--r--   1 pisan  1816340015    2304 Mar  2 16:48 css385.md
-drwxr-xr-x  14 pisan  1816340015     476 Jan 20 11:30 files
+drwxr-xr-x  15 pisan  1816340015     510 Mar  2 16:49 files
 -rw-r--r--   1 pisan  1816340015    3830 Sep 27 13:00 ide-tips.md
 -rw-r--r--   1 pisan  1816340015     710 Dec 23 10:58 my-emacs-tips.md
 -rw-r--r--+  1 pisan  1816340015  259667 Jan 20 12:06 schedule-AUT2017.md
@@ -104,7 +104,7 @@ drwxr-xr-x  14 pisan  1816340015     476 Jan 20 11:30 files
 -rw-r--r--   1 pisan  1816340015     296 Sep 25 12:18 windows.md
 
 ./files:
-total 15864
+total 20528
 -rw-r--r--@ 1 pisan  1816340015   190865 Nov 25 09:17 382-Intro-to-AI-Draft-Syllabus.pdf
 -rw-r--r--@ 1 pisan  1816340015  2750710 Sep 16 11:02 Carrano_Apndx-A_Data_Abstraction_and_Problem_Solving.pdf
 -rw-r--r--@ 1 pisan  1816340015   367179 Sep 16 10:47 Carrano_ToC_Data_Abstraction_Problem_Solving_with_C++.pdf
@@ -115,6 +115,7 @@ total 15864
 -rw-r--r--@ 1 pisan  1816340015   127384 Sep 25 12:48 code-blocks-screenshot.png
 -rwxr-xr-x@ 1 pisan  1816340015   120871 Sep 27 13:01 environment-variables.jpg
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
+-rw-------@ 1 pisan  1816340015  2384087 Mar  2 16:46 the-atlantic-Shooting-and-Video-Games-as-a-Partisan Issue.pdf
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Mar  2 16:48:27 PST 2020
+Mon Mar  2 16:49:20 PST 2020
