@@ -1,5 +1,5 @@
 All Files
-Mon Jan 20 13:07:39 PST 2020
+Mon Mar  2 16:48:27 PST 2020
    - [50-Step-unix](50-Step-unix)
    - [AI-Advances-in-2019](AI-Advances-in-2019)
    - [AWS](AWS)
@@ -51,7 +51,7 @@ Mon Jan 20 13:07:39 PST 2020
 
 ```
 total 7592
--rw-r--r--   1 pisan  1816340015    4208 Jan 16 09:26 50-Step-unix.md
+-rw-r--r--   1 pisan  1816340015    4436 Mar  2 16:48 50-Step-unix.md
 -rw-r--r--   1 pisan  1816340015     317 Oct 11 11:17 AI-Advances-in-2019.md
 -rw-r--r--   1 pisan  1816340015   10874 Sep 16 10:56 AWS.md
 -rw-r--r--   1 pisan  1816340015      13 Jan 20 11:38 Autumn-2017.md
@@ -63,12 +63,12 @@ total 7592
 -rw-r--r--   1 pisan  1816340015    2929 Jan 20 11:44 Home.md
 -rw-r--r--   1 pisan  1816340015    2711 Jan 20 11:27 OLD---DELETE---Running-X-Windows-Applications-Remotely.md
 -rw-r--r--   1 pisan  1816340015    6189 Sep 16 10:56 Python.md
--rw-r--r--   1 pisan  1816340015    3852 Nov 15 10:34 UWB-Room-Reservation.md
+-rw-r--r--   1 pisan  1816340015      72 Mar  2 16:48 UWB-Room-Reservation.md
 -rw-r--r--   1 pisan  1816340015    1718 Nov 27 14:05 VirtualBox-for-Guest-Operating-System.md
 -rw-r--r--   1 pisan  1816340015     427 Jan 20 11:27 _Footer.md
 -rw-r--r--   1 pisan  1816340015      47 Sep 16 10:56 _Sidebar.md
 -rw-r--r--   1 pisan  1816340015    6468 Jan 16 09:43 all-files.html
--rw-r--r--   1 pisan  1816340015    1926 Jan 20 13:07 all-files.md
+-rw-r--r--   1 pisan  1816340015    1926 Mar  2 16:48 all-files.md
 -rw-r--r--   1 pisan  1816340015     936 Jan 16 09:35 all-files.txt
 -rw-r--r--   1 pisan  1816340015    7305 Sep 27 13:00 c-style-tips.md
 -rw-r--r--   1 pisan  1816340015     496 Sep 16 10:56 clang-tidy-template.md
@@ -77,7 +77,7 @@ total 7592
 -rw-r--r--   1 pisan  1816340015    3347 Sep 21 11:25 creating-a-zipfile.md
 -rw-r--r--   1 pisan  1816340015   14987 Jan 16 09:26 css-linux-lab.md
 -rw-r--r--   1 pisan  1816340015     700 Jan 16 09:26 css382.md
--rw-r--r--   1 pisan  1816340015    2133 Nov 25 09:12 css385.md
+-rw-r--r--   1 pisan  1816340015    2304 Mar  2 16:48 css385.md
 drwxr-xr-x  14 pisan  1816340015     476 Jan 20 11:30 files
 -rw-r--r--   1 pisan  1816340015    3830 Sep 27 13:00 ide-tips.md
 -rw-r--r--   1 pisan  1816340015     710 Dec 23 10:58 my-emacs-tips.md
@@ -117,4 +117,4 @@ total 15864
 -rw-r--r--  1 pisan  1816340015     6529 Oct 11 11:18 sample-Makefile.txt
 -rw-r--r--@ 1 pisan  1816340015   553615 Nov 27 14:01 ubuntu-in-virtualbox.jpg
 ```
-Mon Jan 20 13:07:39 PST 2020
+Mon Mar  2 16:48:27 PST 2020
