@@ -39,7 +39,7 @@ Sample Question: Count the number of files that end with .h
 1. Make `not-so-funny` to be executable by everybody, but not readable or writeable by everybody (user and group permissions should stay the same)
 1. Make `not-so-funny` to be executable by user, group and everybody, but no read or write permissions to user group or everybody, and then delete `not-so-funny` without getting a confirmation prompt
 1. Use scp to copy funny to `/tmp` in `csslab9.uwb.edu machine` with the new name `funny-XXX` where XXX is your username
-1. List all files in `/tmp` in csslab9.uwb.edu, use ssh but do not login to csslab9
+1. List all files in `/tmp` in csslab9.uwb.edu, using ssh but without logging in to csslab9. The default shell, usually bash, should not be executed, but of course you have to make a connection to the machine and execute ls on that machine.
 1. Execute  `/tmp/funny-XXX` on `csslab9.uwb.edu`, use ssh but do not login to csslab9, XXX is your username
 1. Count how many files there are in `/usr/bin` that has the word `zip` in them
 1. List all files in `/usr/bin` that has the word `yum` in it using find
