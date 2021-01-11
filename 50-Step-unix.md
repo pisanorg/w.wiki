@@ -1,3 +1,3 @@
 # Moved
 
-https://depts.washington.edu/cssuwb/edit/50-step-unix
+https://depts.washington.edu/cssuwb/wiki/50-step-unix
