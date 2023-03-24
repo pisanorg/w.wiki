@@ -107,7 +107,7 @@ Solution: `lo = 0` and `hi = last index`. Check if target is less than the value
 
 Problem: Given a sorted array of integers, find two numbers that add up to a given target value.
 
-Solution: For each item in the array, perform binary search on the remainder of the array for a value that will get it to the target. Space `O(1)`, Time `O(n log n)` since there are n items in array and doing binary search for each. 
+Solution: For each item in the array, perform binary search on the remainder of the array for a value that will get it to the target. Space `O(1)`, Time `O(log n)` since there are n items in array and doing binary search for each. 
 
 Problem: Given an array, find the number of unique pairs `(i,j)` that have a difference of `k`.
 
